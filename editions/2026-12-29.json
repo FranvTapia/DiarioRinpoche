@@ -3,57 +3,82 @@
   "important": [
     {
       "title": {
-        "en": "Very hot days: Wednesday 30 and Thursday 31",
-        "bo": "ཚེས་ 30 དང་ 31 ཉིན་ཚ་བ་ཧ་ཅང་ཆེན་པོ་ཡོང་གི་རེད།"
+        "en": "Very hot days: Wednesday 30 December to Friday 1 January",
+        "bo": "ཟླ་ 12 ཚེས་ 30 ནས་ཟླ་ 1 ཚེས་ 1 བར་ཚ་བ་ཧ་ཅང་ཆེན་པོ་ཡོང་གི་རེད།"
       },
       "text": {
-        "en": "Santiago can reach 36°C on Thursday. Five other regions, from Coquimbo to Ñuble, will also be very hot. The government has a heat alert for Santiago. Friday will still be hot, up to 33°C.",
-        "bo": "གཟའ་ཕུར་བུར་སན་ཊི་ཡ་གོར་ཚ་བ་ 36°C བར་སླེབས་སྲིད། ཅི་ལིའི་ས་ཁུལ་གཞན་འགའ་ཤས་ལའང་ཚ་བ་ཆེན་པོ་ཡོང་གི་རེད། གཞུང་གིས་ཚ་བའི་ཉེན་བརྡ་བཏང་འདུག གཟའ་པ་སངས་ལ་ད་དུང་ 33°C བར་ཡོང་སྲིད།"
+        "en": "The heat starts on Wednesday morning and ends on Friday afternoon. Thursday will be the hottest day. The Santiago region can reach 37°C. Five other regions, from Coquimbo to Ñuble, will also be very hot. The government has a yellow heat alert for all of the Santiago region.",
+        "bo": "གཟའ་ལྷག་པའི་ཞོགས་པ་ནས་གཟའ་པ་སངས་ཀྱི་ཉིན་གུང་རྗེས་མ་བར་ཚ་བ་ཆེན་པོ་ཡོང་གི་རེད། གཟའ་ཕུར་བུར་ཚ་བ་ཆེ་ཤོས་ཡོང་གི་རེད། སན་ཊི་ཡ་གོའི་ས་ཁུལ་ལ་ 37°C བར་སླེབས་སྲིད། ཀོ་ཀིམ་བོ་ (Coquimbo) ནས་ཉུ་བ་ལེ་ (Ñuble) བར་གྱི་ས་ཁུལ་གཞན་ལྔ་ལའང་ཚ་བ་ཆེན་པོ་ཡོང་གི་རེད། གཞུང་གིས་སན་ཊི་ཡ་གོའི་ས་ཁུལ་ཡོངས་ལ་ཚ་བའི་ཉེན་བརྡ་སེར་པོ་བཏང་འདུག"
       },
       "do": {
-        "en": "Drink water often. Stay in a cool place in the afternoon. Do not do hard work or exercise in the sun.",
-        "bo": "ཆབ་ཡང་ཡང་མཆོད་རོགས་གནང་། ཉིན་གུང་གི་རྗེས་ལ་ས་བསིལ་པོར་བཞུགས་རོགས་གནང་། ཉི་མའི་འོག་ལ་ཕྱག་ལས་ལྗིད་པོ་དང་ལུས་རྩལ་མ་གནང་རོགས།"
+        "en": "Drink water often, even if you are not thirsty. Stay in a cool place from 11:00 to 17:00. Do not do hard work or exercise in the sun. Wear a hat outside.",
+        "bo": "ཁ་མ་སྐོམ་ན་ཡང་ཆབ་ཡང་ཡང་མཆོད་རོགས་གནང་། ཆུ་ཚོད་ 11:00 ནས་ 17:00 བར་ས་བསིལ་པོར་བཞུགས་རོགས་གནང་། ཉི་མའི་འོག་ལ་ཕྱག་ལས་ལྗིད་པོ་དང་ལུས་རྩལ་མ་གནང་རོགས། ཕྱི་ལ་ཕེབས་ན་དབུ་ཞྭ་མནབས་རོགས་གནང་།"
       },
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "ongoing": true,
       "sources": [
         {
-          "name": "La Tercera",
-          "url": "https://www.latercera.com/nacional/noticia/se-esperan-hasta-36c-para-ano-nuevo-senapred-declara-alerta-amarilla-para-la-region-metropolitana-por-calor-intenso/"
+          "name": "The Clinic",
+          "url": "https://www.theclinic.cl/2026/12/29/alerta-por-temperaturas-extremas-en-seis-regiones-de-chile-termometros-llegarian-hasta-los-30o-c-en-ano-nuevo"
         },
         {
-          "name": "Diario El Centro",
-          "url": "https://www.diarioelcentro.cl/2026/12/29/alertan-por-calor-extremo-en-el-maule-y-otras-cinco-regiones-temperaturas-alcanzaran-los-37-c/"
+          "name": "VLN Radio",
+          "url": "https://www.vlnradio.cl/noticias/nacional/region-metropolitana/2026/12/28/senapred-declara-alerta-amarilla-para-la-region-metropolitana-por-calor-intenso-2/"
         }
       ]
     },
     {
       "title": {
-        "en": "Be careful with lettuce and fresh vegetables from Santiago",
-        "bo": "སན་ཊི་ཡ་གོའི་ལེ་ཊུས་ (lettuce) དང་སྔོ་ཚལ་གསར་པར་གཟབ་གཟབ་གནང་རོགས།"
+        "en": "Banks will not open on Thursday 31 December",
+        "bo": "གཟའ་ཕུར་བུ་ཟླ་ 12 ཚེས་ 31 ལ་དངུལ་ཁང་སྒོ་ཕྱེ་གི་མ་རེད།"
       },
       "text": {
-        "en": "Dirty water from a copper mine went into the Mapocho river. Some farms use this river to water vegetables. One lettuce had too much copper in a test. The Medical Association of Chile says some people should not eat fresh vegetables of unknown origin. These are babies, pregnant women, and older people with long-term illness. May Chomali (Minister of Health) says the risk is very low. She says people can eat lettuce if they know where it was grown. New test results may come on Wednesday.",
-        "bo": "ཟངས་ཀྱི་གཏེར་ཁ་ཞིག་ནས་ཆུ་བཙོག་པ་མ་པོ་ཅོ་ (Mapocho) གཙང་པོའི་ནང་ཤོར་འདུག ཞིང་ཁ་ཁ་ཤས་ཀྱིས་གཙང་པོ་འདིའི་ཆུ་སྔོ་ཚལ་ལ་གཏོང་གི་ཡོད་པ་རེད། བརྟག་དཔྱད་སྐབས་ལེ་ཊུས་གཅིག་ལ་ཟངས་མང་དྲགས་འདུག ཅི་ལིའི་སྨན་པའི་ཚོགས་པས་ཕྲུ་གུ་ཆུང་ཆུང་དང་། སྦྲུམ་མ། ནད་གཅོང་ཡོད་པའི་བགྲེས་སོང་བཅས་ཀྱིས་ག་ནས་ཡོང་བ་མི་ཤེས་པའི་སྔོ་ཚལ་གསར་པ་མ་བཟས་ན་ཡག་པོ་རེད་ཅེས་བཤད་འདུག མེ་ཆོ་མ་ལི་ (འཕྲོད་བསྟེན་བློན་ཆེན) ཡིས་ཉེན་ཁ་ཧ་ཅང་ཆུང་ཆུང་རེད་ཅེས་བཤད་འདུག ག་ནས་ཡོང་བ་ཤེས་ན་ལེ་ཊུས་བཟས་ན་འགྲིག་གི་རེད་ཅེས་ཀྱང་བཤད་འདུག བརྟག་དཔྱད་གསར་པའི་གྲུབ་འབྲས་གཟའ་ལྷག་པར་ཡོང་སྲིད།"
+        "en": "It is a bank holiday in all of Chile. Friday 1 January is also a holiday, for everyone. Bank websites, phone apps and cash machines will still work. Supermarkets and other shops can open on Thursday.",
+        "bo": "དེ་ཅི་ལི་ཡོངས་ཀྱི་དངུལ་ཁང་གི་གུང་སང་རེད། གཟའ་པ་སངས་ཟླ་ 1 ཚེས་ 1 ཡང་ཚང་མའི་གུང་སང་རེད། དངུལ་ཁང་གི་དྲ་རྒྱ་དང་། ཁ་པར་གྱི་མཉེན་ཆས་ (app)། དངུལ་འདོན་འཕྲུལ་འཁོར་ (ATM) བཅས་བེད་སྤྱོད་བཏང་ན་འགྲིག་གི་རེད། གཟའ་ཕུར་བུར་ཚོང་ཁང་གཞན་སྒོ་ཕྱེ་ཆོག་གི་རེད།"
       },
       "do": {
-        "en": "Do not eat lettuce if you do not know where it is from. Frozen vegetables, or vegetables from other regions, are a safer choice. Washing does not take the metal out.",
-        "bo": "ལེ་ཊུས་ག་ནས་ཡོང་བ་མི་མཁྱེན་ན་མ་མཆོད་རོགས་གནང་། འཁྱགས་སྔོ་ཚལ་ལམ་ས་ཁུལ་གཞན་ནས་ཡོང་བའི་སྔོ་ཚལ་བདེ་འཇགས་ཆེ་བ་རེད། ཆུས་བཀྲུས་ནས་ལྕགས་རིགས་དེ་འདོན་ཐུབ་ཀྱི་མ་རེད།"
+        "en": "If you need to go to a bank office, go on Wednesday 30 December.",
+        "bo": "དངུལ་ཁང་ལ་ཕེབས་དགོས་ན་གཟའ་ལྷག་པ་ཟླ་ 12 ཚེས་ 30 ལ་ཕེབས་རོགས་གནང་།"
+      },
+      "date": "2026-12-29",
+      "sources": [
+        {
+          "name": "Chilevisión",
+          "url": "https://www.chilevision.cl/noticias/te-ayuda/feriado-bancario-este-es-el-ultimo-dia-habil-para-hacer-tramites-en-sucursales-durante-2026/"
+        },
+        {
+          "name": "Canal 13",
+          "url": "https://www.13.cl/programas/noticias-13/servicios/habra-feriado-bancario-este-2026-asi-funcionaran-los-bancos-el"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Some people should still be careful with lettuce and fresh vegetables",
+        "bo": "མི་ཁ་ཤས་ཀྱིས་ད་དུང་ལེ་ཊུས་ (lettuce) དང་སྔོ་ཚལ་གསར་པར་གཟབ་གཟབ་བྱེད་དགོས་རེད།"
+      },
+      "text": {
+        "en": "Dirty water from a copper mine went into the Mapocho river in Santiago. Some farms use this river to water vegetables. In a test, one lettuce had too much copper, but the cause is not proven. On 26 December the government allowed lettuce sales again, except from one farm in María Pinto. Government food experts say the risk is very low. The Medical Association of Chile still prefers frozen vegetables for babies, pregnant women, and older people with long-term illness. New test results from the University of Chile may come on Wednesday.",
+        "bo": "ཟངས་ཀྱི་གཏེར་ཁ་ཞིག་ནས་ཆུ་བཙོག་པ་སན་ཊི་ཡ་གོའི་མ་པོ་ཅོ་ (Mapocho) གཙང་པོའི་ནང་ཤོར་འདུག ཞིང་ཁ་ཁ་ཤས་ཀྱིས་གཙང་པོ་འདིའི་ཆུ་སྔོ་ཚལ་ལ་གཏོང་གི་ཡོད་པ་རེད། བརྟག་དཔྱད་སྐབས་ལེ་ཊུས་གཅིག་ལ་ཟངས་མང་དྲགས་འདུག འོན་ཀྱང་དེའི་རྒྱུ་མཚན་གཏན་འཁེལ་མི་འདུག ཟླ་ 12 ཚེས་ 26 ལ་གཞུང་གིས་ལེ་ཊུས་འཚོང་བའི་ཆོག་མཆན་ཡང་བསྐྱར་སྤྲད་པ་རེད། འོན་ཀྱང་མ་རི་ཡ་པིན་ཊོ་ (María Pinto) ཡི་ཞིང་ཁ་གཅིག་གི་ལེ་ཊུས་འཚོང་ཆོག་གི་མ་རེད། གཞུང་གི་ཁ་ལག་གི་མཁས་པ་ཚོས་ཉེན་ཁ་ཧ་ཅང་ཆུང་ཆུང་རེད་ཅེས་བཤད་འདུག ཅི་ལིའི་སྨན་པའི་ཚོགས་པས་ཕྲུ་གུ་ཆུང་ཆུང་དང་། སྦྲུམ་མ། ནད་གཅོང་ཡོད་པའི་བགྲེས་སོང་བཅས་ཀྱིས་འཁྱགས་སྔོ་ཚལ་བཟས་ན་ཡག་པ་རེད་ཅེས་ད་དུང་བཤད་ཀྱི་འདུག ཅི་ལིའི་སློབ་གྲྭ་ཆེན་མོའི་བརྟག་དཔྱད་གསར་པའི་གྲུབ་འབྲས་གཟའ་ལྷག་པར་ཡོང་སྲིད།"
+      },
+      "do": {
+        "en": "Do not buy lettuce if the label does not say where it was grown. Babies, pregnant women, and older people with long-term illness: frozen vegetables are a better choice. Wash all vegetables with tap water. But Laura Börgel (poison expert, University of Chile) says washing does not take the metal out.",
+        "bo": "ཐུམ་སྒྲིལ་ལ་ག་ནས་ཡོང་བ་མ་བྲིས་ན་ལེ་ཊུས་དེ་མ་གཟིགས་རོགས་གནང་། ཕྲུ་གུ་ཆུང་ཆུང་དང་། སྦྲུམ་མ། ནད་གཅོང་ཡོད་པའི་བགྲེས་སོང་བཅས་ཀྱིས་འཁྱགས་སྔོ་ཚལ་མཆོད་ན་ཡག་པ་རེད། སྔོ་ཚལ་ཚང་མ་ཁྱིམ་གྱི་ཆབ་ཀྱིས་བསིལ་རོགས་གནང་། འོན་ཀྱང་ལའུ་ར་བོར་ཇེལ་ (ཅི་ལིའི་སློབ་གྲྭ་ཆེན་མོའི་དུག་གི་མཁས་པ) ཡིས་ཆུས་བཀྲུས་ནས་ལྕགས་རིགས་དེ་འདོན་ཐུབ་ཀྱི་མ་རེད་ཅེས་བཤད་འདུག"
       },
       "date": "2026-12-28",
       "ongoing": true,
       "sources": [
         {
-          "name": "Pauta",
-          "url": "https://www.pauta.cl/actualidad/2026/12/24/colmed-santiago-emplaza-al-gobierno-tras-informacion-sumamente-contradictoria-sobre-las-hortalizas.html"
-        },
-        {
-          "name": "The Clinic",
-          "url": "https://www.theclinic.cl/2026/12/24/dos-dias-despues-de-asegurar-que-todas-las-hortalizas-son-seguras-ministra-de-salud-llama-a-no-comercializar-lechugas-de-la-cuenca-del-rio"
-        },
-        {
           "name": "La Tercera",
           "url": "https://www.latercera.com/nacional/noticia/colmed-mantiene-recomendacion-de-preferir-verduras-congeladas-en-la-poblacion-de-riesgo-hasta-conocer-nuevos-resultados-de-analisis/"
+        },
+        {
+          "name": "REDIMIN",
+          "url": "https://www.redimin.cl/minsal-levanta-prohibicion-de-venta-de-lechugas-regadas-con-aguas-del-mapocho-salvo-en-un-predio"
+        },
+        {
+          "name": "Pauta",
+          "url": "https://www.pauta.cl/actualidad/2026/12/24/colmed-santiago-emplaza-al-gobierno-tras-informacion-sumamente-contradictoria-sobre-las-hortalizas.html"
         },
         {
           "name": "Meganoticias",
@@ -67,18 +92,22 @@
         "bo": "སན་ཊི་ཡ་གོའི་ཁྱིམ་གྱི་འཐུང་ཆུ་བདེ་འཇགས་རེད། གཙང་པོའི་ཆུ་བདེ་འཇགས་མ་རེད།"
       },
       "text": {
-        "en": "The Ministry of Health says the water in homes is safe to drink. The government also says a water cut in east Santiago is now less likely. The water company is using other water, not the Mapocho river.",
-        "bo": "འཕྲོད་བསྟེན་ལྷན་ཁང་གིས་ཁྱིམ་ནང་གི་ཆུ་འཐུང་ན་འགྲིག་གི་རེད་ཅེས་བཤད་འདུག སན་ཊི་ཡ་གོའི་ཤར་ཕྱོགས་སུ་ཆུ་ཆད་པའི་ཉེན་ཁ་ཇེ་ཆུང་དུ་ཕྱིན་འདུག ཆུའི་ཀུམ་པ་ནིས་མ་པོ་ཅོ་གཙང་པོའི་ཆུ་མ་ཡིན་པར་ཆུ་གཞན་བེད་སྤྱོད་གཏོང་གི་འདུག"
+        "en": "Six drinking water plants in Santiago are still closed, because the Mapocho river is dirty. There is no date to open them. The water company, Aguas Andinas, says homes in the east of Santiago have normal water. These areas are Las Condes, Vitacura and Lo Barnechea. Their water comes from the Maipo river and from wells. The Ministry of Health says the water in homes is safe to drink.",
+        "bo": "མ་པོ་ཅོ་ (Mapocho) གཙང་པོ་བཙོག་པ་ཡིན་ཙང་སན་ཊི་ཡ་གོའི་འཐུང་ཆུའི་བཟོ་གྲྭ་དྲུག་གི་སྒོ་ད་དུང་བརྒྱབ་ནས་བཞག་འདུག ནམ་སྒོ་ཕྱེ་རྒྱུ་གཏན་འཁེལ་མི་འདུག ཆུའི་ཀུམ་པ་ནིས་ (Aguas Andinas) སན་ཊི་ཡ་གོའི་ཤར་ཕྱོགས་ཀྱི་ཁྱིམ་ལ་ཆུ་ནམ་རྒྱུན་ལྟར་ཡོང་གི་ཡོད་རེད་ཅེས་བཤད་འདུག ས་ཆ་དེ་ཚོ་ནི་ལས་ཀོན་དེས་ (Las Condes) དང་། བི་ཏ་ཀུ་ར་ (Vitacura)། ལོ་བར་ནེ་ཆེ་ཡ་ (Lo Barnechea) བཅས་རེད། ཆུ་དེ་མའི་པོ་ (Maipo) གཙང་པོ་དང་ཁྲོན་པ་ནས་ཡོང་གི་ཡོད་རེད། འཕྲོད་བསྟེན་ལྷན་ཁང་གིས་ཁྱིམ་ནང་གི་ཆུ་བཏུང་ན་འགྲིག་གི་རེད་ཅེས་བཤད་འདུག"
       },
       "do": {
         "en": "You can drink tap water. Do not touch or use water from the Mapocho or San Francisco rivers.",
         "bo": "ཁྱིམ་གྱི་ཆབ་མཆོད་ན་འགྲིག་གི་རེད། མ་པོ་ཅོ་དང་སན་ཕ་རན་སིས་ཀོ་གཙང་པོའི་ཆུ་ལ་མ་རེག་རོགས་གནང་། བེད་སྤྱོད་ཀྱང་མ་གནང་རོགས།"
       },
-      "date": "2026-12-27",
+      "date": "2026-12-29",
       "ongoing": true,
       "sources": [
         {
-          "name": "Redimin",
+          "name": "Cooperativa",
+          "url": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/aguas-andinas-mantendra-paralizadas-seis-plantas-pese-a-mejoria-en-la/2026-12-29/154615.html"
+        },
+        {
+          "name": "REDIMIN",
           "url": "https://www.redimin.cl/manganeso-en-el-mapocho-cae-un-22-y-disminuye-el-riesgo-de-racionamiento-de-agua-en-santiago"
         }
       ]
@@ -135,7 +164,7 @@
       },
       "text": {
         "en": "Chile's government is worried and asks both sides to talk. It did not criticise the attack. It also spoke against Cuba's government. Gabriel Boric (former President of Chile) said the attack is not acceptable. Donald Trump (President of the United States) has a dinner for leaders today. José Antonio Kast (President of Chile) will not go.",
-        "bo": "ཅི་ལིའི་གཞུང་གིས་སེམས་ཁྲལ་བྱས་ནས་ཕྱོགས་གཉིས་ཀར་གྲོས་མོལ་བྱེད་དགོས་ཞེས་བཤད་འདུག འོན་ཀྱང་དམག་རྒོལ་དེར་སྐྱོན་བརྗོད་བྱས་མི་འདུག ཀུ་བའི་གཞུང་ལའང་སྐྱོན་བརྗོད་བྱས་འདུག ག་བི་རེལ་བོ་རིག་ (ཅི་ལིའི་སྲིད་འཛིན་ཟུར་པ) གིས་དམག་རྒོལ་དེ་ངོས་ལེན་བྱེད་ཐབས་མེད་ཅེས་བཤད་འདུག ཧོ་སེ་ཨན་ཊོ་ནི་ཡོ་ཀསྟ་ (ཅི་ལིའི་སྲིད་འཛིན) དེ་རིང་ཊོམ་ཕི་ (ཨ་མེ་རི་ཀའི་སྲིད་འཛིན) ཡི་གསོལ་སྟོན་ལ་ཕེབས་ཀྱི་མ་རེད།"
+        "bo": "ཅི་ལིའི་གཞུང་གིས་སེམས་ཁྲལ་བྱས་ནས་ཕྱོགས་གཉིས་ཀར་གྲོས་མོལ་བྱེད་དགོས་ཞེས་བཤད་འདུག འོན་ཀྱང་དམག་རྒོལ་དེར་སྐྱོན་བརྗོད་བྱས་མི་འདུག ཀུ་བའི་གཞུང་ལའང་སྐྱོན་བརྗོད་བྱས་འདུག ག་བི་རེལ་བོ་རིག་ (ཅི་ལིའི་སྲིད་འཛིན་ཟུར་པ) གིས་དམག་རྒོལ་དེ་ངོས་ལེན་བྱེད་ཐབས་མེད་ཅེས་བཤད་འདུག ཧོ་སེ་ཨན་ཊོ་ནི་ཡོ་ཀསྟ་ (ཅི་ལིའི་སྲིད་འཛིན) དེ་རིང་ཌོ་ནལ་ཊོམ་ཕི་ (ཨ་མེ་རི་ཀའི་སྲིད་འཛིན) ཡི་གསོལ་སྟོན་ལ་ཕེབས་ཀྱི་མ་རེད།"
       },
       "date": "2026-12-28",
       "sources": [
@@ -161,14 +190,39 @@
         "bo": "ཨ་མེ་རི་ཀས་ཀུ་བའི་དམག་དོན་ས་ཆར་དམག་རྒོལ་བྱས་འདུག"
       },
       "text": {
-        "en": "US planes bombed Havana, the capital of Cuba, on Monday. Donald Trump (President of the United States) says Cuba was making weapons that could hit his country. He did not show proof. Cuba says this is not true. Cuba says one person was hurt. It ended its official relations with the United States. China and Russia say the attack broke international law. The United Nations Security Council meets about it today.",
-        "bo": "གཟའ་ཟླ་བར་ཨ་མེ་རི་ཀའི་གནམ་གྲུས་ཀུ་བའི་རྒྱལ་ས་ཧ་ཝ་ན་ལ་འབར་མདེལ་བརྒྱབ་འདུག ཊོམ་ཕི་ (ཨ་མེ་རི་ཀའི་སྲིད་འཛིན) ཡིས་ཀུ་བས་ཨ་མེ་རི་ཀར་གནོད་ཐུབ་པའི་མཚོན་ཆ་བཟོ་བཞིན་པ་རེད་ཅེས་བཤད་འདུག འོན་ཀྱང་ཁོས་བདེན་དཔང་བསྟན་མི་འདུག ཀུ་བས་དེ་བདེན་པ་མ་རེད་ཅེས་བཤད་འདུག ཀུ་བས་མི་གཅིག་ལ་རྨས་སྐྱོན་བྱུང་བ་རེད་ཅེས་བཤད་འདུག ཀུ་བས་ཨ་མེ་རི་ཀ་དང་གཞུང་འབྲེལ་གྱི་འབྲེལ་བ་བཅད་འདུག རྒྱ་ནག་དང་ཨུ་རུ་སུས་དམག་རྒོལ་འདི་རྒྱལ་སྤྱིའི་ཁྲིམས་དང་འགལ་བ་རེད་ཅེས་བཤད་འདུག དེ་རིང་མཉམ་སྦྲེལ་རྒྱལ་ཚོགས་ཀྱིས་འདིའི་སྐོར་ཚོགས་འདུ་ཚོགས་ཀྱི་རེད།"
+        "en": "US planes bombed a navy shipyard in Havana, the capital of Cuba, on Monday. Donald Trump (President of the United States) says Cuba was making weapons that are a danger to his country. He did not show proof, and Cuba says this is not true. Cuba ended its official relations with the United States. Today the United Nations Security Council met about the attack. António Guterres (Secretary-General of the United Nations) said law must be stronger than force. China and Russia also criticised the attack.",
+        "bo": "གཟའ་ཟླ་བར་ཨ་མེ་རི་ཀའི་གནམ་གྲུས་ཀུ་བའི་རྒྱལ་ས་ཧ་ཝ་ན་ལ་ཡོད་པའི་མཚོ་དམག་གི་གྲུ་བཟོ་གྲྭ་ཞིག་ལ་འབར་མདེལ་བརྒྱབ་འདུག ཌོ་ནལ་ཊོམ་ཕི་ (ཨ་མེ་རི་ཀའི་སྲིད་འཛིན) ཡིས་ཀུ་བས་ཨ་མེ་རི་ཀར་ཉེན་ཁ་ཡོད་པའི་མཚོན་ཆ་བཟོ་གི་ཡོད་རེད་ཅེས་བཤད་འདུག འོན་ཀྱང་ཁོས་བདེན་དཔང་བསྟན་མི་འདུག ཀུ་བས་དེ་བདེན་པ་མ་རེད་ཅེས་བཤད་འདུག ཀུ་བས་ཨ་མེ་རི་ཀ་དང་གཞུང་འབྲེལ་གྱི་འབྲེལ་བ་བཅད་འདུག དེ་རིང་མཉམ་སྦྲེལ་རྒྱལ་ཚོགས་ཀྱི་བདེ་འཇགས་ལྷན་ཚོགས་ཀྱིས་འདིའི་སྐོར་ཚོགས་འདུ་ཚོགས་པ་རེད། ཨན་ཊོ་ནི་ཡོ་གུ་ཏེ་རེས་ (མཉམ་སྦྲེལ་རྒྱལ་ཚོགས་ཀྱི་དྲུང་ཆེ་ཆེན་མོ) ཡིས་ཁྲིམས་ནི་དྲག་ཤུགས་ལས་ཆེ་བ་དགོས་རེད་ཅེས་བཤད་འདུག རྒྱ་ནག་དང་ཨུ་རུ་སུས་ཀྱང་དམག་རྒོལ་འདིར་སྐྱོན་བརྗོད་བྱས་འདུག"
       },
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "sources": [
         {
-          "name": "Security Council Report",
-          "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"
+          "name": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1169085"
+        },
+        {
+          "name": "AP / ClickOnDetroit",
+          "url": "https://www.clickondetroit.com/news/2026/12/29/the-latest-un-to-hold-emergency-meeting-over-us-attack-on-cuba/"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Ships carrying oil were hit in the sea near Iran",
+        "bo": "ཨི་རན་དང་ཉེ་བའི་མཚོ་ལ་སྣུམ་གྱི་གྲུ་གཟིངས་ལ་གནོད་སྐྱོན་བྱུང་འདུག"
+      },
+      "text": {
+        "en": "Two oil ships were hit on Monday in the Strait of Hormuz, a British sea safety office says. Much of the world's oil goes through this narrow sea passage. Iran's Revolutionary Guards (a military force) say three ships hit sea bombs. The US military says it destroyed an Iranian sea drone (a boat without people). Iran says it will not talk unless the United States ends its economic punishments and sea blockade. Oil costs about 90 dollars a barrel, nearly 50% more than in January. Expensive oil can raise the price of petrol in many countries.",
+        "bo": "དབྱིན་ཇིའི་མཚོ་དོན་བདེ་འཇགས་ལས་ཁུངས་ཀྱིས་གཟའ་ཟླ་བར་ཧོར་མུཛ་ (Hormuz) མཚོ་ལམ་ལ་སྣུམ་གྱི་གྲུ་གཟིངས་གཉིས་ལ་གནོད་སྐྱོན་བྱུང་བ་རེད་ཅེས་བཤད་འདུག འཛམ་གླིང་གི་སྣུམ་མང་པོ་མཚོ་ལམ་དོག་པོ་འདི་ནས་འགྲོ་གི་ཡོད་རེད། ཨི་རན་གྱི་གསར་བརྗེའི་སྲུང་དམག་ (Revolutionary Guards) གིས་གྲུ་གཟིངས་གསུམ་མཚོའི་འབར་མདེལ་ལ་ཐུག་པ་རེད་ཅེས་བཤད་འདུག ཨ་མེ་རི་ཀའི་དམག་མིས་ཨི་རན་གྱི་མི་མེད་གྲུ་ (sea drone) ཞིག་བཤིགས་པ་རེད་ཅེས་བཤད་འདུག ཨི་རན་གྱིས་ཨ་མེ་རི་ཀས་དཔལ་འབྱོར་གྱི་ཆད་པ་དང་མཚོ་ལམ་བཀག་འགོག་མཚམས་མ་བཞག་ན་གྲོས་མོལ་བྱེད་ཀྱི་མ་རེད་ཅེས་བཤད་འདུག ད་ལྟ་སྣུམ་ཟེམ་གཅིག་གི་གོང་ཨ་སྒོར་ 90 ཙམ་རེད། དེ་ཟླ་ 1 པའི་གོང་ལས་བརྒྱ་ཆ་ 50 ཙམ་མང་བ་རེད། སྣུམ་གྱི་གོང་ཆེན་པོ་ཡིན་ཙང་རྒྱལ་ཁབ་མང་པོར་རླངས་འཁོར་གྱི་སྣུམ་གྱི་གོང་འཕར་སྲིད།"
+      },
+      "date": "2026-12-29",
+      "sources": [
+        {
+          "name": "Reuters / Business Recorder",
+          "url": "https://www.brecorder.com/news/40455779/oil-prices-steady-though-hormuz-tanker-attacks-revive-some-supply-concerns"
+        },
+        {
+          "name": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/middle-east-war-latest-news-29-december-iran-three-oil-tankers-strike-mines-in-the-strait-of-hormuz-AJ6qOczC"
         }
       ]
     },
@@ -195,18 +249,18 @@
     },
     {
       "title": {
-        "en": "New US law will sell fewer advanced computer chips to China",
-        "bo": "ཨ་མེ་རི་ཀའི་ཁྲིམས་གསར་པས་རྒྱ་ནག་ལ་གློག་ཀླད་ཀྱི་ཆིབ་ (chip) མཐོ་རིམ་ཉུང་དུ་འཚོང་གི་རེད།"
+        "en": "Floods killed at least 115 people in the capital of Congo",
+        "bo": "ཀོང་གོའི་རྒྱལ་སར་ཆུ་ལོག་གིས་ཉུང་མཐར་མི་ 115 འདས་པ་རེད།"
       },
       "text": {
-        "en": "These chips are used for artificial intelligence (AI). Donald Trump (President of the United States) does not like the law. He says it will hurt relations with China. But he will not stop it, so it will become law without his signature.",
-        "bo": "ཆིབ་འདི་དག་མིས་བཟོས་རིག་ནུས་ (AI) ལ་བེད་སྤྱོད་གཏོང་གི་རེད། ཊོམ་ཕི་ (ཨ་མེ་རི་ཀའི་སྲིད་འཛིན) ཁྲིམས་འདིར་དགའ་པོ་མི་འདུག ཁོས་ཁྲིམས་འདིས་རྒྱ་ནག་དང་འབྲེལ་བར་གནོད་ཀྱི་རེད་ཅེས་བཤད་འདུག འོན་ཀྱང་ཁོས་བཀག་གི་མ་རེད། དེར་བརྟེན་ཁོང་གི་མཚན་རྟགས་མེད་པར་ཁྲིམས་སུ་འགྱུར་གྱི་རེད།"
+        "en": "Kinshasa is the capital of the Democratic Republic of the Congo, in Africa. About 17 million people live there. Heavy rain fell for four days last week. Water and mud destroyed homes and roads. Daniel Bumba (Governor of Kinshasa) said 115 people died. Patrick Muyaya (spokesperson of Congo's government) said 12 people are missing. He said the city must prepare for more storms.",
+        "bo": "ཀིན་ཤ་ས་ (Kinshasa) ནི་ཨ་ཧྥི་རི་ཀའི་རྒྱལ་ཁབ་ཀོང་གོའི་རྒྱལ་ས་རེད། དེར་མི་ས་ཡ་ 17 ཙམ་ཡོད་པ་རེད། བདུན་ཕྲག་སྔོན་མར་ཉིན་བཞིར་ཆར་པ་ཆེན་པོ་བབས་པ་རེད། ཆུ་དང་འདམ་གྱིས་ཁང་པ་དང་ལམ་ཁག་བཤིགས་འདུག ཌ་ནི་ཡེལ་བུམ་བ་ (ཀིན་ཤ་སའི་སྤྱི་ཁྱབ) ཡིས་མི་ 115 འདས་པ་རེད་ཅེས་བཤད་འདུག པ་ཊིརིག་མུ་ཡ་ཡ་ (ཀོང་གོའི་གཞུང་གི་སྨྲ་བརྗོད་པ) ཡིས་མི་ 12 ད་དུང་རྙེད་མི་འདུག་ཅེས་བཤད་འདུག ཁོང་གིས་གྲོང་ཁྱེར་གྱིས་རླུང་ཆར་གཞན་ལ་གྲ་སྒྲིག་བྱེད་དགོས་ཞེས་ཀྱང་བཤད་འདུག"
       },
       "date": "2026-12-27",
       "sources": [
         {
-          "name": "Reuters, in TimesLIVE",
-          "url": "https://www.timeslive.co.za/news/world/2026-12-28-trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law/"
+          "name": "AFP / Taipei Times",
+          "url": "https://www.taipeitimes.com/News/world/archives/2026/12/27/2003870173"
         }
       ]
     },
@@ -217,7 +271,7 @@
       },
       "text": {
         "en": "It happened on 23 December. Finland's planes shot the missile down. Vladimir Putin (President of Russia) says it was a technical problem. This matters because Finland is in NATO, a military group with the United States and Europe. Alexander Stubb (President of Finland) also thinks it was not on purpose.",
-        "bo": "འདི་ཟླ་བ་འདིའི་ཚེས་ 23 ལ་བྱུང་བ་རེད། ཕིན་ལན་གྱི་དམག་གི་གནམ་གྲུས་འཕུར་མདའ་དེ་བཤིག་པ་རེད། པུ་ཊིན་ (ཨུ་རུ་སུའི་སྲིད་འཛིན) གྱིས་འཕྲུལ་ཆས་ཀྱི་སྐྱོན་རེད་ཅེས་བཤད་འདུག འདི་གལ་ཆེན་པོ་རེད། གང་ཡིན་ཟེར་ན་ཕིན་ལན་ནི་ཨ་མེ་རི་ཀ་དང་ཡུ་རོབ་ཀྱི་དམག་དོན་མཐུན་ཚོགས་ NATO ཡི་ནང་ཡོད་པ་རེད། ཕིན་ལན་གྱི་སྲིད་འཛིན་གྱིས་ཀྱང་བསམ་བཞིན་དུ་བྱས་པ་མ་རེད་བསམ་གྱི་འདུག"
+        "bo": "འདི་ཟླ་བ་འདིའི་ཚེས་ 23 ལ་བྱུང་བ་རེད། ཕིན་ལན་གྱི་དམག་གི་གནམ་གྲུས་འཕུར་མདའ་དེ་བཤིག་པ་རེད། བ་ལ་དི་མིར་པུ་ཊིན་ (ཨུ་རུ་སུའི་སྲིད་འཛིན) གྱིས་འཕྲུལ་ཆས་ཀྱི་སྐྱོན་རེད་ཅེས་བཤད་འདུག འདི་གལ་ཆེན་པོ་རེད། གང་ཡིན་ཟེར་ན་ཕིན་ལན་ནི་ཨ་མེ་རི་ཀ་དང་ཡུ་རོབ་ཀྱི་དམག་དོན་མཐུན་ཚོགས་ NATO ཡི་ནང་ཡོད་པ་རེད། ཨ་ལེག་ཟན་ཌར་སི་ཊུབ་ (ཕིན་ལན་གྱི་སྲིད་འཛིན) ཡིས་ཀྱང་བསམ་བཞིན་དུ་བྱས་པ་མ་རེད་བསམ་གྱི་འདུག"
       },
       "date": "2026-12-28",
       "sources": [
@@ -228,23 +282,6 @@
         {
           "name": "AP, in Gulf News",
           "url": "https://gulfnews.com/world/europe/putin-admits-russian-missile-crossed-into-finland-last-week-in-an-unintentional-incident-1.500798817"
-        }
-      ]
-    },
-    {
-      "title": {
-        "en": "India plans how to use its new trade agreements",
-        "bo": "རྒྱ་གར་གྱིས་ཚོང་ལས་གྲོས་མཐུན་གསར་པ་ཇི་ལྟར་བེད་སྤྱོད་གཏོང་རྒྱུའི་འཆར་གཞི་བཟོ་གི་འདུག"
-      },
-      "text": {
-        "en": "Narendra Modi (Prime Minister of India) met his economic advisers. He wants India to sell more products to other countries and create more jobs.",
-        "bo": "ན་རེན་དྲ་མོ་དི་ (རྒྱ་གར་སྲིད་བློན) ཁོང་གི་དཔལ་འབྱོར་སློབ་སྟོན་པ་ཚོ་དང་ཐུག་འཕྲད་གནང་འདུག ཁོང་གིས་རྒྱ་གར་གྱི་ཐོན་རྫས་རྒྱལ་ཁབ་གཞན་ལ་མང་བ་འཚོང་རྒྱུ་དང་ལས་ཀ་མང་བ་བཟོ་རྒྱུའི་འདོད་པ་ཡོད་པ་རེད།"
-      },
-      "date": "2026-12-29",
-      "sources": [
-        {
-          "name": "India Shipping News",
-          "url": "https://indiashippingnews.com/export/pm-modi-chairs-meeting-with-the-economic-advisory-council-to-the-prime-minister-eac-pm/"
         }
       ]
     }
