@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-29",
+  "important": [
+    {
+      "title": {
+        "en": "Very hot days: Wednesday 30 and Thursday 31",
+        "bo": "ཚེས་ 30 དང་ 31 ཉིན་ཚ་བ་ཧ་ཅང་ཆེན་པོ་ཡོང་གི་རེད།"
+      },
+      "text": {
+        "en": "Santiago can reach 36°C on Thursday. Five other regions, from Coquimbo to Ñuble, will also be very hot. The government has a heat alert for Santiago. Friday will still be hot, up to 33°C.",
+        "bo": "གཟའ་ཕུར་བུར་སན་ཊི་ཡ་གོར་ཚ་བ་ 36°C བར་སླེབས་སྲིད། ཅི་ལིའི་ས་ཁུལ་གཞན་འགའ་ཤས་ལའང་ཚ་བ་ཆེན་པོ་ཡོང་གི་རེད། གཞུང་གིས་ཚ་བའི་ཉེན་བརྡ་བཏང་འདུག གཟའ་པ་སངས་ལ་ད་དུང་ 33°C བར་ཡོང་སྲིད།"
+      },
+      "do": {
+        "en": "Drink water often. Stay in a cool place in the afternoon. Do not do hard work or exercise in the sun.",
+        "bo": "ཆུ་ཡང་ཡང་འཐུང་རོགས། ཉིན་གུང་རྗེས་ས་བསིལ་སར་བཞུགས་རོགས། ཉི་མའི་འོག་ལས་ཀ་ལྗིད་པོ་མ་གནང་རོགས།"
+      },
+      "date": "2026-12-28",
+      "ongoing": true,
+      "sources": [
+        {"name": "La Tercera", "url": "https://www.latercera.com/nacional/noticia/se-esperan-hasta-36c-para-ano-nuevo-senapred-declara-alerta-amarilla-para-la-region-metropolitana-por-calor-intenso/"},
+        {"name": "Diario El Centro", "url": "https://www.diarioelcentro.cl/2026/12/29/alertan-por-calor-extremo-en-el-maule-y-otras-cinco-regiones-temperaturas-alcanzaran-los-37-c/"}
+      ]
+    },
+    {
+      "title": {
+        "en": "Be careful with lettuce and fresh vegetables from Santiago",
+        "bo": "སན་ཊི་ཡ་གོའི་ལེ་ཊུས་ (lettuce) དང་སྔོ་ཚལ་གསར་པར་གཟབ་གཟབ་གནང་རོགས།"
+      },
+      "text": {
+        "en": "Dirty water from a copper mine went into the Mapocho river. Some farms use this river to water vegetables. One lettuce had too much copper in a test. The Medical Association of Chile says some people should not eat fresh vegetables of unknown origin. These are babies, pregnant women, and older people with long-term illness. May Chomali (Minister of Health) says the risk is very low. She says people can eat lettuce if they know where it was grown. New test results may come on Wednesday.",
+        "bo": "ཟངས་ཀྱི་གཏེར་ཁ་ཞིག་ནས་ཆུ་བཙོག་པ་མ་པོ་ཅོ་ (Mapocho) གཙང་པོའི་ནང་ཤོར་འདུག ཞིང་ཁ་ཁ་ཤས་ཀྱིས་གཙང་པོ་འདིའི་ཆུ་སྔོ་ཚལ་ལ་གཏོང་གི་ཡོད་པ་རེད། བརྟག་དཔྱད་སྐབས་ལེ་ཊུས་གཅིག་ལ་ཟངས་མང་དྲགས་འདུག ཅི་ལིའི་སྨན་པའི་ཚོགས་པས་ཕྲུ་གུ་ཆུང་ཆུང་དང་། སྦྲུམ་མ། ནད་གཅོང་ཡོད་པའི་རྒན་པ་བཅས་ཀྱིས་ག་ནས་ཡོང་བ་མི་ཤེས་པའི་སྔོ་ཚལ་གསར་པ་མ་བཟའ་ན་ཡག་པོ་རེད་ཅེས་བཤད་འདུག མེ་ཆོ་མ་ལི་ (འཕྲོད་བསྟེན་བློན་ཆེན) ཡིས་ཉེན་ཁ་ཧ་ཅང་ཆུང་ཆུང་རེད་ཅེས་བཤད་འདུག ག་ནས་ཡོང་བ་ཤེས་ན་ལེ་ཊུས་བཟས་ན་འགྲིག་གི་རེད་ཅེས་ཀྱང་བཤད་འདུག བརྟག་དཔྱད་གསར་པའི་གྲུབ་འབྲས་གཟའ་ལྷག་པར་ཡོང་སྲིད།"
+      },
+      "do": {
+        "en": "Do not eat lettuce if you do not know where it is from. Frozen vegetables, or vegetables from other regions, are a safer choice. Washing does not take the metal out.",
+        "bo": "ལེ་ཊུས་ག་ནས་ཡོང་བ་མི་ཤེས་ན་མ་མཆོད་རོགས། འཁྱགས་སྔོ་ཚལ་ལམ་ས་ཁུལ་གཞན་ནས་ཡོང་བའི་སྔོ་ཚལ་བདེ་འཇགས་ཆེ་བ་རེད། ཆུས་བཀྲུས་ནས་ལྕགས་རིགས་དེ་འདོན་ཐུབ་ཀྱི་མ་རེད།"
+      },
+      "date": "2026-12-23",
+      "ongoing": true,
+      "sources": [
+        {"name": "Pauta", "url": "https://www.pauta.cl/actualidad/2026/12/24/colmed-santiago-emplaza-al-gobierno-tras-informacion-sumamente-contradictoria-sobre-las-hortalizas.html"},
+        {"name": "The Clinic", "url": "https://www.theclinic.cl/2026/12/24/dos-dias-despues-de-asegurar-que-todas-las-hortalizas-son-seguras-ministra-de-salud-llama-a-no-comercializar-lechugas-de-la-cuenca-del-rio"},
+        {"name": "La Tercera", "url": "https://www.latercera.com/nacional/noticia/colmed-mantiene-recomendacion-de-preferir-verduras-congeladas-en-la-poblacion-de-riesgo-hasta-conocer-nuevos-resultados-de-analisis/"},
+        {"name": "Meganoticias", "url": "https://meganoticias.cl/nacional/539454-toxicologa-riesgos-consumir-lechuga-agua-contaminada-mapocho-24-12-2026.html"}
+      ]
+    },
+    {
+      "title": {
+        "en": "Tap water in Santiago is safe, but the river is not",
+        "bo": "སན་ཊི་ཡ་གོའི་ཁྱིམ་གྱི་འཐུང་ཆུ་བདེ་འཇགས་རེད། གཙང་པོའི་ཆུ་བདེ་འཇགས་མ་རེད།"
+      },
+      "text": {
+        "en": "The Ministry of Health says the water in homes is safe to drink. The government also says a water cut in east Santiago is now less likely. The water company is using other water, not the Mapocho river.",
+        "bo": "འཕྲོད་བསྟེན་ལྷན་ཁང་གིས་ཁྱིམ་ནང་གི་ཆུ་འཐུང་ན་འགྲིག་གི་རེད་ཅེས་བཤད་འདུག སན་ཊི་ཡ་གོའི་ཤར་ཕྱོགས་སུ་ཆུ་ཆད་པའི་ཉེན་ཁ་ཇེ་ཆུང་དུ་ཕྱིན་འདུག ཆུའི་ཀུམ་པ་ནིས་མ་པོ་ཅོ་གཙང་པོའི་ཆུ་མ་ཡིན་པར་ཆུ་གཞན་བེད་སྤྱོད་གཏོང་གི་འདུག"
+      },
+      "do": {
+        "en": "You can drink tap water. Do not touch or use water from the Mapocho or San Francisco rivers.",
+        "bo": "ཁྱིམ་གྱི་ཆུ་མཆོད་ན་འགྲིག་གི་རེད། མ་པོ་ཅོ་དང་སན་ཕ་རན་སིས་ཀོ་གཙང་པོའི་ཆུ་ལ་མ་རེག་རོགས། བེད་སྤྱོད་ཀྱང་མ་གནང་རོགས།"
+      },
+      "date": "2026-12-27",
+      "ongoing": true,
+      "sources": [
+        {"name": "Redimin", "url": "https://www.redimin.cl/manganeso-en-el-mapocho-cae-un-22-y-disminuye-el-riesgo-de-racionamiento-de-agua-en-santiago"}
+      ]
+    },
+    {
+      "title": {
+        "en": "Many people have the flu now",
+        "bo": "ད་ལྟ་མི་མང་པོར་ཆམ་རིམས་ཕོག་འདུག"
+      },
+      "text": {
+        "en": "There is more flu (influenza A) in Chile than is normal in December. Flu and Covid-19 are most common in people aged 65 or older.",
+        "bo": "ཟླ་བ་འདིར་ཅི་ལིར་ཆམ་རིམས་ནམ་རྒྱུན་ལས་མང་བ་འདུག ཆམ་རིམས་དང་ Covid-19 ནི་ལོ་ 65 ཡན་གྱི་མི་ལ་མང་ཤོས་ཕོག་གི་འདུག"
+      },
+      "do": {
+        "en": "Wash your hands often. Use a mask if you have a cough. See a doctor quickly if it is hard to breathe. Ask about the flu vaccine if you did not get it this year.",
+        "bo": "ལག་པ་ཡང་ཡང་བཀྲུ་རོགས། གློ་རྒྱག་གི་ཡོད་ན་ཁ་རས་གྱོན་རོགས། དབུགས་གཏོང་དཀའ་ལས་ཁག་པོ་བྱུང་ན་མགྱོགས་པོ་སྨན་པ་བསྟེན་རོགས། ད་ལོ་ཆམ་རིམས་ཀྱི་སྔོན་འགོག་སྨན་ཁབ་བརྒྱབ་མེད་ན་སྨན་པར་བཀའ་འདྲི་གནང་རོགས།"
+      },
+      "date": "2026-12-18",
+      "ongoing": true,
+      "sources": [
+        {"name": "Cooperativa", "url": "https://www.cooperativa.cl/noticias/pais/salud/enfermedades-respiratorias/minsal-reporto-inusual-alza-de-circulacion-de-virus-respiratorios/2026-12-18/161654.html"}
+      ]
+    }
+  ],
+  "chile": [
+    {
+      "title": {
+        "en": "The mine that made the river dirty stays closed until 15 January",
+        "bo": "གཙང་པོ་བཙོག་པ་བཟོས་པའི་གཏེར་ཁ་དེ་ཟླ་ 1 ཚེས་ 15 བར་སྒོ་བརྒྱབ་ནས་བཞག་གི་རེད།"
+      },
+      "text": {
+        "en": "The mine is called Los Bronces. Its owner is the company Anglo American. The government counted at least 17 leaks since 25 November. The company must now test the water, the soil and the wells. Its first report is due on 4 January.",
+        "bo": "གཏེར་ཁའི་མིང་ལ་ལོས་བྲོན་སེས་ (Los Bronces) ཟེར། ཟླ་ 11 ཚེས་ 25 ནས་བཟུང་ཆུ་བཙོག་པ་ཐེངས་ 17 ཙམ་ཤོར་འདུག ཀུམ་པ་ནིས་ཆུ་དང་། ས། ཁྲོན་པ་བཅས་ལ་བརྟག་དཔྱད་བྱེད་དགོས་ཀྱི་རེད། སྙན་ཞུ་དང་པོ་ཟླ་ 1 ཚེས་ 4 ལ་འབུལ་དགོས་ཀྱི་རེད།"
+      },
+      "date": "2026-12-28",
+      "sources": [
+        {"name": "La Tercera", "url": "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/"}
+      ]
+    },
+    {
+      "title": {
+        "en": "Electricity will cost less from 1 January in most of Chile",
+        "bo": "ཟླ་ 1 ཚེས་ 1 ནས་ཅི་ལིའི་ས་ཁུལ་མང་ཆེ་བར་གློག་རིན་ཆག་གི་རེད།"
+      },
+      "text": {
+        "en": "The price goes down in 13 of 16 regions. The average is 4.4% less. In Santiago it is about 4% less. It goes up in Los Ríos, Los Lagos and Magallanes. Ximena Rincón (Minister of Energy) gave this news in November.",
+        "bo": "ས་ཁུལ་ 16 ནས་ 13 ལ་གློག་རིན་ཆག་གི་རེད། ཆ་སྙོམས་བྱས་ན་ 4.4% ཆག་གི་རེད། སན་ཊི་ཡ་གོར་ 4% ཙམ་ཆག་གི་རེད། འོན་ཀྱང་ལོས་རི་ཨོས་དང་། ལོས་ལ་གོས། མ་ག་ལྱ་ནེས་བཅས་ས་ཁུལ་གསུམ་ལ་གོང་འཕར་གྱི་རེད། ཞི་མེ་ན་རིན་ཀོན་ (ནུས་ཁུངས་བློན་ཆེན) གྱིས་གསལ་བསྒྲགས་བྱས་པ་རེད།"
+      },
+      "date": "2026-11-18",
+      "ongoing": true,
+      "sources": [
+        {"name": "24 Horas", "url": "https://www.24horas.cl/actualidad/economia/gobierno-anuncia-disminucion-cuentas-de-la-luz-regiones-"},
+        {"name": "El Mostrador", "url": "https://www.elmostrador.cl/datos-utiles/2026/10/17/cuentas-de-la-luz-bajaran-desde-enero-de-2027-revisa-cuanto-disminuiran-por-region"}
+      ]
+    },
+    {
+      "title": {
+        "en": "Chile asks for calm after the US attack on Cuba",
+        "bo": "ཨ་མེ་རི་ཀས་ཀུ་བར་དམག་རྒོལ་བྱས་རྗེས་ཅི་ལིས་ཞི་བའི་འབོད་སྐུལ་བྱས་འདུག"
+      },
+      "text": {
+        "en": "Chile's government is worried and asks both sides to talk. It did not criticise the attack. It also spoke against Cuba's government. Gabriel Boric (former President of Chile) said the attack is not acceptable. Donald Trump (President of the United States) has a dinner for leaders today. José Antonio Kast (President of Chile) will not go.",
+        "bo": "ཅི་ལིའི་གཞུང་གིས་སེམས་ཁྲལ་བྱས་ནས་ཕྱོགས་གཉིས་ཀར་གྲོས་མོལ་བྱེད་དགོས་ཞེས་བཤད་འདུག འོན་ཀྱང་དམག་རྒོལ་དེར་སྐྱོན་བརྗོད་བྱས་མི་འདུག ཀུ་བའི་གཞུང་ལའང་སྐྱོན་བརྗོད་བྱས་འདུག ག་བི་རེལ་བོ་རིག་ (ཅི་ལིའི་སྲིད་འཛིན་ཟུར་པ) གིས་དམག་རྒོལ་དེ་ངོས་ལེན་བྱེད་ཐབས་མེད་ཅེས་བཤད་འདུག ཧོ་སེ་ཨན་ཊོ་ནི་ཡོ་ཀསྟ་ (ཅི་ལིའི་སྲིད་འཛིན) དེ་རིང་ཊོམ་ཕི་ (ཨ་མེ་རི་ཀའི་སྲིད་འཛིན) ཡི་གསོལ་སྟོན་ལ་ཕེབས་ཀྱི་མ་རེད།"
+      },
+      "date": "2026-12-28",
+      "sources": [
+        {"name": "The Clinic", "url": "https://www.theclinic.cl/2026/12/28/gobierno-de-kast-evita-condenar-ataque-de-ee-uu-a-cuba-aboga-por-privilegiar-el-dialogo-y-reafirma-su-rechazo-a-la-dictadura-castrista"},
+        {"name": "Cooperativa", "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/presidente-kast-no-participara-de-cena-del-escudo-de-las-americas/2026-12-28/154441.html"},
+        {"name": "Curacaví Digital", "url": "https://www.curacavidigital.cl/2026/12/28/reacciones-en-chile-sobre-agresion-de-eeuu-a-cuba/"}
+      ]
+    }
+  ],
+  "world": [
+    {
+      "title": {
+        "en": "The United States attacked military places in Cuba",
+        "bo": "ཨ་མེ་རི་ཀས་ཀུ་བའི་དམག་དོན་ས་ཆར་དམག་རྒོལ་བྱས་འདུག"
+      },
+      "text": {
+        "en": "US planes bombed Havana, the capital of Cuba, on Monday. Donald Trump (President of the United States) says Cuba was making weapons that could hit his country. He did not show proof. Cuba says this is not true. Cuba says one person was hurt. It ended its official relations with the United States. China and Russia say the attack broke international law. The United Nations Security Council meets about it today.",
+        "bo": "གཟའ་ཟླ་བར་ཨ་མེ་རི་ཀའི་གནམ་གྲུས་ཀུ་བའི་རྒྱལ་ས་ཧ་ཝ་ན་ལ་འབར་མདེལ་བརྒྱབ་འདུག ཊོམ་ཕི་ (ཨ་མེ་རི་ཀའི་སྲིད་འཛིན) ཡིས་ཀུ་བས་ཨ་མེ་རི་ཀར་གནོད་ཐུབ་པའི་མཚོན་ཆ་བཟོ་བཞིན་པ་རེད་ཅེས་བཤད་འདུག འོན་ཀྱང་ཁོས་བདེན་དཔང་བསྟན་མི་འདུག ཀུ་བས་དེ་བདེན་པ་མ་རེད་ཅེས་བཤད་འདུག ཀུ་བས་མི་གཅིག་ལ་རྨས་སྐྱོན་བྱུང་བ་རེད་ཅེས་བཤད་འདུག ཀུ་བས་ཨ་མེ་རི་ཀ་དང་གཞུང་འབྲེལ་གྱི་འབྲེལ་བ་བཅད་འདུག རྒྱ་ནག་དང་ཨུ་རུ་སུས་དམག་རྒོལ་འདི་རྒྱལ་སྤྱིའི་ཁྲིམས་དང་འགལ་བ་རེད་ཅེས་བཤད་འདུག དེ་རིང་མཉམ་སྦྲེལ་རྒྱལ་ཚོགས་ཀྱིས་འདིའི་སྐོར་ཚོགས་འདུ་ཚོགས་ཀྱི་རེད།"
+      },
+      "date": "2026-12-28",
+      "sources": [
+        {"name": "Security Council Report", "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"}
+      ]
+    },
+    {
+      "title": {
+        "en": "New US law will sell fewer advanced computer chips to China",
+        "bo": "ཨ་མེ་རི་ཀའི་ཁྲིམས་གསར་པས་རྒྱ་ནག་ལ་གློག་ཀླད་ཀྱི་ཆིབ་ (chip) མཐོ་རིམ་ཉུང་དུ་འཚོང་གི་རེད།"
+      },
+      "text": {
+        "en": "These chips are used for artificial intelligence (AI). Donald Trump (President of the United States) does not like the law. He says it will hurt relations with China. But he will not stop it, so it will become law without his signature.",
+        "bo": "ཆིབ་འདི་དག་མིས་བཟོས་རིག་ནུས་ (AI) ལ་བེད་སྤྱོད་གཏོང་གི་རེད། ཊོམ་ཕི་ (ཨ་མེ་རི་ཀའི་སྲིད་འཛིན) ཁྲིམས་འདིར་དགའ་པོ་མི་འདུག ཁོས་ཁྲིམས་འདིས་རྒྱ་ནག་དང་འབྲེལ་བར་གནོད་ཀྱི་རེད་ཅེས་བཤད་འདུག འོན་ཀྱང་ཁོས་བཀག་གི་མ་རེད། དེར་བརྟེན་ཁོང་གི་མཚན་རྟགས་མེད་པར་ཁྲིམས་སུ་འགྱུར་གྱི་རེད།"
+      },
+      "date": "2026-12-27",
+      "sources": [
+        {"name": "Reuters, in TimesLIVE", "url": "https://www.timeslive.co.za/news/world/2026-12-28-trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law/"}
+      ]
+    },
+    {
+      "title": {
+        "en": "Russia says its missile entered Finland by mistake",
+        "bo": "ཨུ་རུ་སུས་ཁོང་ཚོའི་འཕུར་མདའ་ཞིག་ནོར་ནས་ཕིན་ལན་ནང་སླེབས་པ་རེད་ཅེས་བཤད་འདུག"
+      },
+      "text": {
+        "en": "It happened on 23 December. Finland's planes shot the missile down. Vladimir Putin (President of Russia) says it was a technical problem. This matters because Finland is in NATO, a military group with the United States and Europe. Alexander Stubb (President of Finland) also thinks it was not on purpose.",
+        "bo": "འདི་ཟླ་བ་འདིའི་ཚེས་ 23 ལ་བྱུང་བ་རེད། ཕིན་ལན་གྱི་དམག་གི་གནམ་གྲུས་འཕུར་མདའ་དེ་བཤིག་པ་རེད། པུ་ཊིན་ (ཨུ་རུ་སུའི་སྲིད་འཛིན) གྱིས་འཕྲུལ་ཆས་ཀྱི་སྐྱོན་རེད་ཅེས་བཤད་འདུག འདི་གལ་ཆེན་པོ་རེད། གང་ཡིན་ཟེར་ན་ཕིན་ལན་ནི་ཨ་མེ་རི་ཀ་དང་ཡུ་རོབ་ཀྱི་དམག་དོན་མཐུན་ཚོགས་ NATO ཡི་ནང་ཡོད། ཕིན་ལན་གྱི་སྲིད་འཛིན་གྱིས་ཀྱང་བསམ་བཞིན་དུ་བྱས་པ་མ་རེད་བསམ་གྱི་འདུག"
+      },
+      "date": "2026-12-28",
+      "sources": [
+        {"name": "CBS News", "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/"},
+        {"name": "AP, in Gulf News", "url": "https://gulfnews.com/world/europe/putin-admits-russian-missile-crossed-into-finland-last-week-in-an-unintentional-incident-1.500798817"}
+      ]
+    },
+    {
+      "title": {
+        "en": "India plans how to use its new trade agreements",
+        "bo": "རྒྱ་གར་གྱིས་ཚོང་ལས་གྲོས་མཐུན་གསར་པ་ཇི་ལྟར་བེད་སྤྱོད་གཏོང་རྒྱུའི་འཆར་གཞི་བཟོ་གི་འདུག"
+      },
+      "text": {
+        "en": "Narendra Modi (Prime Minister of India) met his economic advisers. He wants India to sell more products to other countries and create more jobs.",
+        "bo": "ན་རེན་དྲ་མོ་དི་ (རྒྱ་གར་སྲིད་བློན) ཁོང་གི་དཔལ་འབྱོར་སློབ་སྟོན་པ་ཚོ་དང་ཐུག་འཕྲད་གནང་འདུག ཁོང་གིས་རྒྱ་གར་གྱི་ཐོན་རྫས་རྒྱལ་ཁབ་གཞན་ལ་མང་བ་འཚོང་རྒྱུ་དང་ལས་ཀ་མང་བ་བཟོ་རྒྱུའི་འདོད་པ་ཡོད་པ་རེད།"
+      },
+      "date": "2026-12-29",
+      "sources": [
+        {"name": "India Shipping News", "url": "https://indiashippingnews.com/export/pm-modi-chairs-meeting-with-the-economic-advisory-council-to-the-prime-minister-eac-pm/"}
+      ]
+    }
+  ]
+}
