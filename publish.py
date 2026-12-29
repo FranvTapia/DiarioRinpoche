@@ -17,6 +17,40 @@ def cifras(t):
     n = set(re.findall(r'\d+', t.replace(',', '')))
     return n | {str(i) for i, m in enumerate(MESES, 1) if re.search(rf'\b{m}\b', t)}
 
+# Reglas de TIBETAN_GUIDE.md: la forma de estas partículas depende de la letra final anterior.
+GRUPOS = [
+    ({'གི': 'གང', 'ཀྱི': 'དབས', 'གྱི': 'ནམརལ'}, 'genitivo'),
+    ({'གིས': 'གང', 'ཀྱིས': 'དབས', 'གྱིས': 'ནམརལ'}, 'agente'),
+    ({'ཅེས': 'གདབ', 'ཞེས': 'ངནམརལས'}, 'cita'),
+    ({'ཅིག': 'གདབ', 'ཞིག': 'ངནམརལ', 'ཤིག': 'ས'}, 'artículo'),
+    ({'ཏུ': 'གབ', 'དུ': 'ངདནམརལ', 'སུ': 'ས'}, 'lugar'),
+]
+
+def letra_final(silaba):
+    """Consonante final de una sílaba, o None si termina en vocal."""
+    pilas = re.findall(r'[\u0F40-\u0F6C][\u0F71-\u0F84\u0F90-\u0FBC]*', silaba)
+    if len(pilas) > 1 and pilas[-1] in 'གངདནབམརལས':
+        return pilas[-1]
+    return None
+
+def errores_tibetano(t):
+    e = []
+    for tramo in re.findall(r'[\u0F40-\u0FBC་]+', t):
+        s = [x for x in tramo.split('་') if x]
+        for a, b in zip(s, s[1:]):
+            f = letra_final(a)
+            for formas, nombre in GRUPOS:
+                if f and b in formas and f not in formas[b]:
+                    bien = next((k for k, v in formas.items() if f in v), '?')
+                    e.append(f'{nombre}: "{a}་{b}" debería ser "{a}་{bien}"')
+    if re.search('ང།', t):
+        e.append('falta el tsheg entre ང y །')
+    if re.search('[^་།\\s]ག།', t) or re.search('་ག།', t):
+        e.append('no se escribe །  después de ག')
+    for m in re.findall(r'(?:ཡིན|ཡོད)།', t):
+        e.append(f'cierre en primera persona: "{m}" (usa རེད, ཡོད་རེད o ཡོད་པ་རེད)')
+    return e
+
 def main():
     if len(sys.argv) != 2:
         sys.exit(__doc__)
@@ -64,6 +98,7 @@ def main():
                     fallas.append(f'{d}.{campo}: "bo" no está en tibetano')
                 if re.search(r'[༠-༩]', tib):
                     fallas.append(f'{d}.{campo}: usa cifras 0-9 en el tibetano')
+                fallas += [f'{d}.{campo}: {x}' for x in errores_tibetano(tib)]
                 # Una cifra que está en tibetano y no en inglés suele ser un error de traducción.
                 if cifras(tib) - cifras(ing):
                     fallas.append(f'{d}.{campo}: cifras en tibetano que no están en inglés: {sorted(cifras(tib) - cifras(ing))}')

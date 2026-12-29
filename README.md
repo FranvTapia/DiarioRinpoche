@@ -7,7 +7,8 @@ Diario de noticias en inglés sencillo y tibetano, sin farándula ni entretenci�
 - `editions/AAAA-MM-DD.json`: una edición, con tres secciones: `important`, `chile` y `world`.
 - `editions.json`: lista de ediciones. La actualiza `publish.py`; no se edita a mano.
 - `GLOSSARY.md`: palabras tibetanas acordadas. **Las correcciones del lector van aquí.**
-- `publish.py`: revisa una edición y la registra.
+- `TIBETAN_GUIDE.md`: reglas de tibetano que la tarea lee antes de traducir.
+- `publish.py`: revisa una edición, incluidas varias reglas del tibetano, y la registra.
 - `index.html`, `style.css`, `app.js`: el sitio. GitHub Pages lo sirve desde la raíz de `main`.
 
 ## Formato de una noticia

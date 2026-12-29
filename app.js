@@ -56,7 +56,7 @@ function story(s, edition) {
   meta.append('Source: ');
   for (const x of s.sources) meta.append(el('a', { href: x.url, target: '_blank', rel: 'noopener' }, x.name));
   return el('article', {},
-    el('div', { class: 'pair' }, side(en, 'en', 'What to do'), side(bo, 'bo', 'ག་རེ་བྱེད་དགོས།')), meta);
+    el('div', { class: 'pair' }, side(en, 'en', 'What to do'), side(bo, 'bo', 'ག་རེ་གནང་དགོས་རེད།')), meta);
 }
 function section(id, tEn, tBo, items, edition) {
   const s = el('section', { id }, el('h2', {}, en('span', tEn), bo('span', tBo)));
