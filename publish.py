@@ -5,6 +5,7 @@ Uso: python3 publish.py AAAA-MM-DD
 """
 import datetime, json, pathlib, re, sys
 
+MAX_DIAS = 10              # antigüedad máxima de una noticia o de la última novedad de un aviso
 MAX_PALABRAS = 20          # por oración en inglés
 LIMITES = {'important': (1, 5), 'chile': (0, 5), 'world': (0, 5)}
 TIB = re.compile(r'[\u0F40-\u0FBC]')
@@ -39,8 +40,11 @@ def main():
             if extra:
                 fallas.append(f'{d}: claves desconocidas {sorted(extra)}')
             try:
-                if datetime.date.fromisoformat(s['date']) > hoy:
+                dias = (hoy - datetime.date.fromisoformat(s['date'])).days
+                if dias < 0:
                     fallas.append(f'{d}: fecha futura')
+                elif dias > MAX_DIAS:
+                    fallas.append(f'{d}: tiene {dias} días, máximo {MAX_DIAS}')
             except (KeyError, ValueError):
                 fallas.append(f'{d}: falta "date" (AAAA-MM-DD)')
             if sec == 'important' and 'do' not in s:

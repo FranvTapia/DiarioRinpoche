@@ -38,3 +38,9 @@ Si el lector corrige una palabra, cámbiala aquí: la corrección vale para toda
 | older people | རྒན་པ |
 | pregnant women | སྦྲུམ་མ |
 | missile | འཕུར་མདའ |
+| Tibet | བོད |
+| Dalai Lama | ཏཱ་ལའི་བླ་མ་མཆོག |
+| Tibetan Buddhism | བོད་བརྒྱུད་ནང་བསྟན |
+| Mongolia | སོག་པོ |
+| Jebtsundamba | རྗེ་བཙུན་དམ་པ |
+| enthronement | ཁྲི་འདོན |

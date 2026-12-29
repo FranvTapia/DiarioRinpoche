@@ -23,7 +23,7 @@ Diario de noticias en inglés sencillo y tibetano, sin farándula ni entretenci�
 }
 ```
 
-`do` (qué hacer) es obligatorio en `important` y opcional en el resto. `date` es la fecha de la noticia. `ongoing` marca un aviso anterior que sigue vigente.
+`do` (qué hacer) es obligatorio en `important` y opcional en el resto. `date` es la fecha de la noticia, y no puede tener más de 10 días. `ongoing` marca un aviso anterior que sigue vigente; en ese caso `date` es la fecha de su última novedad.
 
 Para publicar: `python3 publish.py AAAA-MM-DD`, commit y push a `main`.
 

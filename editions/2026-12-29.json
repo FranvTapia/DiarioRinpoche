@@ -17,8 +17,14 @@
       "date": "2026-12-28",
       "ongoing": true,
       "sources": [
-        {"name": "La Tercera", "url": "https://www.latercera.com/nacional/noticia/se-esperan-hasta-36c-para-ano-nuevo-senapred-declara-alerta-amarilla-para-la-region-metropolitana-por-calor-intenso/"},
-        {"name": "Diario El Centro", "url": "https://www.diarioelcentro.cl/2026/12/29/alertan-por-calor-extremo-en-el-maule-y-otras-cinco-regiones-temperaturas-alcanzaran-los-37-c/"}
+        {
+          "name": "La Tercera",
+          "url": "https://www.latercera.com/nacional/noticia/se-esperan-hasta-36c-para-ano-nuevo-senapred-declara-alerta-amarilla-para-la-region-metropolitana-por-calor-intenso/"
+        },
+        {
+          "name": "Diario El Centro",
+          "url": "https://www.diarioelcentro.cl/2026/12/29/alertan-por-calor-extremo-en-el-maule-y-otras-cinco-regiones-temperaturas-alcanzaran-los-37-c/"
+        }
       ]
     },
     {
@@ -34,13 +40,25 @@
         "en": "Do not eat lettuce if you do not know where it is from. Frozen vegetables, or vegetables from other regions, are a safer choice. Washing does not take the metal out.",
         "bo": "ལེ་ཊུས་ག་ནས་ཡོང་བ་མི་ཤེས་ན་མ་མཆོད་རོགས། འཁྱགས་སྔོ་ཚལ་ལམ་ས་ཁུལ་གཞན་ནས་ཡོང་བའི་སྔོ་ཚལ་བདེ་འཇགས་ཆེ་བ་རེད། ཆུས་བཀྲུས་ནས་ལྕགས་རིགས་དེ་འདོན་ཐུབ་ཀྱི་མ་རེད།"
       },
-      "date": "2026-12-23",
+      "date": "2026-12-28",
       "ongoing": true,
       "sources": [
-        {"name": "Pauta", "url": "https://www.pauta.cl/actualidad/2026/12/24/colmed-santiago-emplaza-al-gobierno-tras-informacion-sumamente-contradictoria-sobre-las-hortalizas.html"},
-        {"name": "The Clinic", "url": "https://www.theclinic.cl/2026/12/24/dos-dias-despues-de-asegurar-que-todas-las-hortalizas-son-seguras-ministra-de-salud-llama-a-no-comercializar-lechugas-de-la-cuenca-del-rio"},
-        {"name": "La Tercera", "url": "https://www.latercera.com/nacional/noticia/colmed-mantiene-recomendacion-de-preferir-verduras-congeladas-en-la-poblacion-de-riesgo-hasta-conocer-nuevos-resultados-de-analisis/"},
-        {"name": "Meganoticias", "url": "https://meganoticias.cl/nacional/539454-toxicologa-riesgos-consumir-lechuga-agua-contaminada-mapocho-24-12-2026.html"}
+        {
+          "name": "Pauta",
+          "url": "https://www.pauta.cl/actualidad/2026/12/24/colmed-santiago-emplaza-al-gobierno-tras-informacion-sumamente-contradictoria-sobre-las-hortalizas.html"
+        },
+        {
+          "name": "The Clinic",
+          "url": "https://www.theclinic.cl/2026/12/24/dos-dias-despues-de-asegurar-que-todas-las-hortalizas-son-seguras-ministra-de-salud-llama-a-no-comercializar-lechugas-de-la-cuenca-del-rio"
+        },
+        {
+          "name": "La Tercera",
+          "url": "https://www.latercera.com/nacional/noticia/colmed-mantiene-recomendacion-de-preferir-verduras-congeladas-en-la-poblacion-de-riesgo-hasta-conocer-nuevos-resultados-de-analisis/"
+        },
+        {
+          "name": "Meganoticias",
+          "url": "https://meganoticias.cl/nacional/539454-toxicologa-riesgos-consumir-lechuga-agua-contaminada-mapocho-24-12-2026.html"
+        }
       ]
     },
     {
@@ -59,7 +77,10 @@
       "date": "2026-12-27",
       "ongoing": true,
       "sources": [
-        {"name": "Redimin", "url": "https://www.redimin.cl/manganeso-en-el-mapocho-cae-un-22-y-disminuye-el-riesgo-de-racionamiento-de-agua-en-santiago"}
+        {
+          "name": "Redimin",
+          "url": "https://www.redimin.cl/manganeso-en-el-mapocho-cae-un-22-y-disminuye-el-riesgo-de-racionamiento-de-agua-en-santiago"
+        }
       ]
     },
     {
@@ -68,17 +89,24 @@
         "bo": "ད་ལྟ་མི་མང་པོར་ཆམ་རིམས་ཕོག་འདུག"
       },
       "text": {
-        "en": "There is more flu (influenza A) in Chile than is normal in December. Flu and Covid-19 are most common in people aged 65 or older.",
-        "bo": "ཟླ་བ་འདིར་ཅི་ལིར་ཆམ་རིམས་ནམ་རྒྱུན་ལས་མང་བ་འདུག ཆམ་རིམས་དང་ Covid-19 ནི་ལོ་ 65 ཡན་གྱི་མི་ལ་མང་ཤོས་ཕོག་གི་འདུག"
+        "en": "There is much more flu (influenza A) in Chile than is normal in summer. Doctors found 913 cases in one week. In the same week last year there were 376. The flu can be serious for older people, small children and pregnant women. It can also be serious for people with a long-term illness.",
+        "bo": "ཅི་ལིར་དབྱར་ཁར་ཆམ་རིམས་ནམ་རྒྱུན་ལས་མང་བ་འདུག བདུན་ཕྲག་གཅིག་ནང་མི་ 913 ལ་ཕོག་འདུག ན་ནིང་གི་བདུན་ཕྲག་དེར་མི་ 376 ལ་ཕོག་པ་རེད། རྒན་པ་དང་། ཕྲུ་གུ་ཆུང་ཆུང་། སྦྲུམ་མ། ནད་གཅོང་ཡོད་པའི་མི་བཅས་ལ་ཉེན་ཁ་ཆེ་བ་ཡོད།"
       },
       "do": {
-        "en": "Wash your hands often. Use a mask if you have a cough. See a doctor quickly if it is hard to breathe. Ask about the flu vaccine if you did not get it this year.",
-        "bo": "ལག་པ་ཡང་ཡང་བཀྲུ་རོགས། གློ་རྒྱག་གི་ཡོད་ན་ཁ་རས་གྱོན་རོགས། དབུགས་གཏོང་དཀའ་ལས་ཁག་པོ་བྱུང་ན་མགྱོགས་པོ་སྨན་པ་བསྟེན་རོགས། ད་ལོ་ཆམ་རིམས་ཀྱི་སྔོན་འགོག་སྨན་ཁབ་བརྒྱབ་མེད་ན་སྨན་པར་བཀའ་འདྲི་གནང་རོགས།"
+        "en": "Wash your hands often and open the windows. Use a mask if you are sick. See a doctor quickly if it is hard to breathe or your chest hurts. Are you 60 or older, without a flu vaccine this year? The Ministry of Health asks you to get one.",
+        "bo": "ལག་པ་ཡང་ཡང་བཀྲུ་རོགས། སྒེའུ་ཁུང་ཕྱེ་རོགས། ན་ཚ་ཡོད་ན་ཁ་རས་གྱོན་རོགས། དབུགས་གཏོང་དཀའ་ལས་ཁག་པོ་བྱུང་བའམ་བྲང་ཁོག་ན་ན་མགྱོགས་པོ་སྨན་པ་བསྟེན་རོགས། འཕྲོད་བསྟེན་ལྷན་ཁང་གིས་ལོ་ 60 ཡན་གྱི་མི་ཚོར་ཆམ་རིམས་ཀྱི་སྔོན་འགོག་སྨན་ཁབ་བརྒྱབ་མེད་ན་རྒྱག་རོགས་ཞེས་བཤད་འདུག"
       },
-      "date": "2026-12-18",
+      "date": "2026-12-28",
       "ongoing": true,
       "sources": [
-        {"name": "Cooperativa", "url": "https://www.cooperativa.cl/noticias/pais/salud/enfermedades-respiratorias/minsal-reporto-inusual-alza-de-circulacion-de-virus-respiratorios/2026-12-18/161654.html"}
+        {
+          "name": "La Tercera",
+          "url": "https://www.latercera.com/tendencias/noticia/es-algo-totalmente-anormal-los-sintomas-de-la-influenza-a-la-enfermedad-que-aumenta-sus-casos-en-chile/"
+        },
+        {
+          "name": "Cooperativa",
+          "url": "https://www.cooperativa.cl/noticias/pais/salud/enfermedades-respiratorias/minsal-reporto-inusual-alza-de-circulacion-de-virus-respiratorios/2026-12-18/161654.html"
+        }
       ]
     }
   ],
@@ -94,23 +122,10 @@
       },
       "date": "2026-12-28",
       "sources": [
-        {"name": "La Tercera", "url": "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/"}
-      ]
-    },
-    {
-      "title": {
-        "en": "Electricity will cost less from 1 January in most of Chile",
-        "bo": "ཟླ་ 1 ཚེས་ 1 ནས་ཅི་ལིའི་ས་ཁུལ་མང་ཆེ་བར་གློག་རིན་ཆག་གི་རེད།"
-      },
-      "text": {
-        "en": "The price goes down in 13 of 16 regions. The average is 4.4% less. In Santiago it is about 4% less. It goes up in Los Ríos, Los Lagos and Magallanes. Ximena Rincón (Minister of Energy) gave this news in November.",
-        "bo": "ས་ཁུལ་ 16 ནས་ 13 ལ་གློག་རིན་ཆག་གི་རེད། ཆ་སྙོམས་བྱས་ན་ 4.4% ཆག་གི་རེད། སན་ཊི་ཡ་གོར་ 4% ཙམ་ཆག་གི་རེད། འོན་ཀྱང་ལོས་རི་ཨོས་དང་། ལོས་ལ་གོས། མ་ག་ལྱ་ནེས་བཅས་ས་ཁུལ་གསུམ་ལ་གོང་འཕར་གྱི་རེད། ཞི་མེ་ན་རིན་ཀོན་ (ནུས་ཁུངས་བློན་ཆེན) གྱིས་གསལ་བསྒྲགས་བྱས་པ་རེད།"
-      },
-      "date": "2026-11-18",
-      "ongoing": true,
-      "sources": [
-        {"name": "24 Horas", "url": "https://www.24horas.cl/actualidad/economia/gobierno-anuncia-disminucion-cuentas-de-la-luz-regiones-"},
-        {"name": "El Mostrador", "url": "https://www.elmostrador.cl/datos-utiles/2026/10/17/cuentas-de-la-luz-bajaran-desde-enero-de-2027-revisa-cuanto-disminuiran-por-region"}
+        {
+          "name": "La Tercera",
+          "url": "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/"
+        }
       ]
     },
     {
@@ -124,9 +139,18 @@
       },
       "date": "2026-12-28",
       "sources": [
-        {"name": "The Clinic", "url": "https://www.theclinic.cl/2026/12/28/gobierno-de-kast-evita-condenar-ataque-de-ee-uu-a-cuba-aboga-por-privilegiar-el-dialogo-y-reafirma-su-rechazo-a-la-dictadura-castrista"},
-        {"name": "Cooperativa", "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/presidente-kast-no-participara-de-cena-del-escudo-de-las-americas/2026-12-28/154441.html"},
-        {"name": "Curacaví Digital", "url": "https://www.curacavidigital.cl/2026/12/28/reacciones-en-chile-sobre-agresion-de-eeuu-a-cuba/"}
+        {
+          "name": "The Clinic",
+          "url": "https://www.theclinic.cl/2026/12/28/gobierno-de-kast-evita-condenar-ataque-de-ee-uu-a-cuba-aboga-por-privilegiar-el-dialogo-y-reafirma-su-rechazo-a-la-dictadura-castrista"
+        },
+        {
+          "name": "Cooperativa",
+          "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/presidente-kast-no-participara-de-cena-del-escudo-de-las-americas/2026-12-28/154441.html"
+        },
+        {
+          "name": "Curacaví Digital",
+          "url": "https://www.curacavidigital.cl/2026/12/28/reacciones-en-chile-sobre-agresion-de-eeuu-a-cuba/"
+        }
       ]
     }
   ],
@@ -142,7 +166,31 @@
       },
       "date": "2026-12-28",
       "sources": [
-        {"name": "Security Council Report", "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"}
+        {
+          "name": "Security Council Report",
+          "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Mongolia has a new Buddhist leader, and China asks for caution",
+        "bo": "སོག་པོར་རྗེ་བཙུན་དམ་པ་གསར་པ་ཁྲི་འདོན་གནང་འདུག རྒྱ་ནག་གིས་གཟབ་གཟབ་བྱེད་དགོས་ཞེས་བཤད་འདུག"
+      },
+      "text": {
+        "en": "Today a monastery in Mongolia installed the 10th Jebtsundamba (Bogd Gegeen). He is a boy, 11 years old. The Dalai Lama (spiritual leader of Tibetan Buddhism) supported this choice. China says it has the right to approve Tibetan Buddhist leaders. Mao Ning (spokesperson of China's foreign ministry) asked Mongolia to take China's view seriously. This may cause problems between the two countries.",
+        "bo": "དེ་རིང་སོག་པོའི་དགོན་པ་ཞིག་ཏུ་རྗེ་བཙུན་དམ་པ་སྐུ་ཕྲེང་ 10 པ་ཁྲི་འདོན་གནང་འདུག ཁོང་དགུང་ལོ་ 11 ཡིན། ཏཱ་ལའི་བླ་མ་མཆོག་ (བོད་བརྒྱུད་ནང་བསྟན་གྱི་བླ་མ) གིས་ངོས་འཛིན་འདིར་རྒྱབ་སྐྱོར་གནང་འདུག རྒྱ་ནག་གིས་བོད་བརྒྱུད་ནང་བསྟན་གྱི་བླ་མར་ཆོག་མཆན་སྤྲོད་པའི་ཐོབ་ཐང་ཡོད་ཅེས་བཤད་འདུག མའོ་ཉིང་ (རྒྱ་ནག་ཕྱི་སྲིད་ལྷན་ཁང་གི་སྨྲ་བརྗོད་པ) ཡིས་སོག་པོས་རྒྱ་ནག་གི་ལྟ་བར་དོ་སྣང་བྱེད་དགོས་ཞེས་བཤད་འདུག འདིས་རྒྱལ་ཁབ་གཉིས་བར་དཀའ་ངལ་བཟོ་སྲིད།"
+      },
+      "date": "2026-12-29",
+      "sources": [
+        {
+          "name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-29/mongolia-appoints-11yo-boy-as-new-spiritual-leader/107544070"
+        },
+        {
+          "name": "Reuters, in US News",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-29/china-urges-mongolia-to-heed-its-views-on-dalai-lama"
+        }
       ]
     },
     {
@@ -156,7 +204,10 @@
       },
       "date": "2026-12-27",
       "sources": [
-        {"name": "Reuters, in TimesLIVE", "url": "https://www.timeslive.co.za/news/world/2026-12-28-trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law/"}
+        {
+          "name": "Reuters, in TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/world/2026-12-28-trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law/"
+        }
       ]
     },
     {
@@ -170,8 +221,14 @@
       },
       "date": "2026-12-28",
       "sources": [
-        {"name": "CBS News", "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/"},
-        {"name": "AP, in Gulf News", "url": "https://gulfnews.com/world/europe/putin-admits-russian-missile-crossed-into-finland-last-week-in-an-unintentional-incident-1.500798817"}
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/"
+        },
+        {
+          "name": "AP, in Gulf News",
+          "url": "https://gulfnews.com/world/europe/putin-admits-russian-missile-crossed-into-finland-last-week-in-an-unintentional-incident-1.500798817"
+        }
       ]
     },
     {
@@ -185,7 +242,10 @@
       },
       "date": "2026-12-29",
       "sources": [
-        {"name": "India Shipping News", "url": "https://indiashippingnews.com/export/pm-modi-chairs-meeting-with-the-economic-advisory-council-to-the-prime-minister-eac-pm/"}
+        {
+          "name": "India Shipping News",
+          "url": "https://indiashippingnews.com/export/pm-modi-chairs-meeting-with-the-economic-advisory-council-to-the-prime-minister-eac-pm/"
+        }
       ]
     }
   ]

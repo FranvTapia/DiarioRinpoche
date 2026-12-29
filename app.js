@@ -28,9 +28,9 @@ function setLang(l) {
   document.querySelectorAll('[data-set]').forEach(b => b.setAttribute('aria-pressed', b.dataset.set === l));
   store.set('lang', l);
 }
-let size = Number(store.get('size')) || 21;
+let size = Number(store.get('size')) || 20;
 function setSize(s) {
-  size = Math.min(34, Math.max(17, s));
+  size = Math.min(34, Math.max(16, s));
   document.documentElement.style.setProperty('--size', size + 'px');
   store.set('size', size);
 }
@@ -42,8 +42,8 @@ setSize(size);
 
 function story(s, edition) {
   const side = (make, l, label) => {
-    const d = make('div', '');
-    d.append(el('h3', { lang: l }, s.title[l]), el('p', { lang: l }, s.text[l]));
+    const d = make('div', '', 'side');
+    d.append(el('h3', { lang: l }, s.title[l]), el('p', { class: 'body', lang: l }, s.text[l]));
     if (s.do) d.append(el('p', { class: 'do', lang: l }, el('b', {}, label), s.do[l]));
     d.removeAttribute('lang');
     return d;
@@ -51,18 +51,34 @@ function story(s, edition) {
   const meta = el('p', { class: 'meta' });
   if (s.date !== edition) {
     const day = dateEn(s.date, { day: 'numeric', month: 'long' });
-    meta.append(s.ongoing ? `Since ${day}, still important. ` : `News from ${day}. `);
+    meta.append(s.ongoing ? `Still important. Last news: ${day}. ` : `News from ${day}. `);
   }
   meta.append('Source: ');
   for (const x of s.sources) meta.append(el('a', { href: x.url, target: '_blank', rel: 'noopener' }, x.name));
   return el('article', {},
     el('div', { class: 'pair' }, side(en, 'en', 'What to do'), side(bo, 'bo', 'ག་རེ་བྱེད་དགོས།')), meta);
 }
-function section(cls, tEn, tBo, items, edition) {
-  const s = el('section', { class: cls }, el('h2', {}, en('span', tEn), bo('span', tBo)));
+function section(id, tEn, tBo, items, edition) {
+  const s = el('section', { id }, el('h2', {}, en('span', tEn), bo('span', tBo)));
   if (items.length) s.append(...items.map(i => story(i, edition)));
   else s.append(en('p', 'No big news today.', 'empty'), bo('p', 'དེ་རིང་གསར་འགྱུར་གལ་ཆེན་མི་འདུག', 'empty'));
   return s;
+}
+// Marca en el menú la sección que se está leyendo.
+function trackSections() {
+  const links = [...document.querySelectorAll('#menu a')];
+  const parts = links.map(a => document.querySelector(a.hash));
+  const mark = () => {
+    const end = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
+    let now = 0;
+    parts.forEach((p, i) => { if (p.getBoundingClientRect().top < innerHeight * .35) now = i; });
+    if (end && scrollY > 0) now = parts.length - 1;
+    links.forEach((a, i) => i === now ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+  };
+  addEventListener('scroll', mark, { passive: true });
+  addEventListener('resize', mark);
+  mark();
+  if (location.hash) document.querySelector('section' + location.hash)?.scrollIntoView();
 }
 async function json(path) {
   const r = await fetch(path, { cache: 'no-cache' });
@@ -85,9 +101,10 @@ async function json(path) {
     }
     out.push(
       section('important', 'Most important', 'གལ་ཆེ་ཤོས།', e.important, date),
-      section('', 'Chile', 'ཅི་ལི།', e.chile, date),
-      section('', 'World', 'འཛམ་གླིང་།', e.world, date));
+      section('chile', 'Chile', 'ཅི་ལི།', e.chile, date),
+      section('world', 'World', 'འཛམ་གླིང་།', e.world, date));
     $('paper').replaceChildren(...out);
+    trackSections();
     $('list').append(...all.map(d => el('li', {}, el('a', { href: '?date=' + d }, dateEn(d)))));
   } catch (err) {
     console.error(err);
