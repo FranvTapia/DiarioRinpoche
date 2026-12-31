@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-31",
+  "important": [
+    {
+      "title": {
+        "en": "Very hot today: Santiago can reach 37°C",
+        "bo": "དེ་རིང་ཚ་བ་ཧ་ཅང་ཆེན་པོ་རེད། སན་ཊི་ཡ་གོར་ 37°C བར་སླེབས་སྲིད།"
+      },
+      "text": {
+        "en": "Today, Thursday, the Santiago region can reach 35 to 37°C. One weather model shows up to 40°C in a few places, but this is not certain. Tomorrow, Friday, it will be a little less hot, about 33°C. The yellow heat alert for all of the Santiago region continues. Tonight will be warm too, about 23°C at midnight. The government also asks people not to use sky lanterns or metal confetti at New Year. Sky lanterns are paper lights with fire inside, and they can start fires.",
+        "bo": "དེ་རིང་གཟའ་ཕུར་བུར་སན་ཊི་ཡ་གོའི་ས་ཁུལ་ལ་ 35°C ནས་ 37°C བར་སླེབས་སྲིད། གནམ་གཤིས་ཀྱི་རྩིས་གཅིག་གིས་ས་ཆ་ཁ་ཤས་ལ་ 40°C བར་སླེབས་སྲིད་ཅེས་བསྟན་འདུག འོན་ཀྱང་དེ་གཏན་འཁེལ་མ་རེད། སང་ཉིན་གཟའ་པ་སངས་ལ་ཚ་བ་ཏོག་ཙམ་ཆུང་བ་ 33°C ཙམ་ཡོང་གི་རེད། སན་ཊི་ཡ་གོའི་ས་ཁུལ་ཡོངས་ཀྱི་ཚ་བའི་ཉེན་བརྡ་སེར་པོ་ད་དུང་ཡོད་རེད། དོ་དགོང་ཡང་དྲོན་མོ་ཡོང་གི་རེད། མཚན་དཀྱིལ་ལ་ 23°C ཙམ་ཡོང་གི་རེད། གཞུང་གིས་ལོ་གསར་སྐབས་གནམ་ལ་གཏོང་བའི་ཤོག་བུའི་སྒྲོན་མེ་ (sky lanterns) དང་ལྕགས་རིགས་ཀྱི་ཤོག་བུ་ཞིབ་མོ་ (metal confetti) བེད་སྤྱོད་མ་གཏོང་རོགས་ཞེས་བཤད་འདུག སྒྲོན་མེ་དེའི་ནང་ལ་མེ་ཡོད་རེད། དེས་མེ་ཤོར་སྲིད།"
+      },
+      "do": {
+        "en": "Drink water often. Stay in a cool place or in the shade. Do not do hard work or exercise in the sun in the middle of the day. Do not use sky lanterns or metal confetti. If someone is confused or faints in the heat, call 131 (ambulance) and cool the person.",
+        "bo": "ཆབ་ཡང་ཡང་མཆོད་རོགས་གནང་། ས་བསིལ་པོའམ་གྲིབ་མའི་ནང་བཞུགས་རོགས་གནང་། ཉིན་གུང་ལ་ཉི་མའི་འོག་ལ་ཕྱག་ལས་ལྗིད་པོ་དང་ལུས་རྩལ་མ་གནང་རོགས། གནམ་ལ་གཏོང་བའི་སྒྲོན་མེ་དང་ལྕགས་རིགས་ཀྱི་ཤོག་བུ་ཞིབ་མོ་བེད་སྤྱོད་མ་གནང་རོགས། ཚ་བའི་རྐྱེན་གྱིས་མི་ཞིག་མགོ་འཁོར་བའམ་བརྒྱལ་བ་བྱུང་ན། 131 (སྨན་པའི་རླངས་འཁོར) ལ་ཁ་པར་གནང་རོགས། མི་དེའི་གཟུགས་པོ་བསིལ་པོ་བཟོ་རོགས་གནང་།"
+      },
+      "date": "2026-12-30",
+      "ongoing": true,
+      "sources": [
+        {
+          "name": "El Desconcierto",
+          "url": "https://eldesconcierto.cl/actualidad/el-2026-se-despide-calor-extremo-santiago-rozaria-los-40c-y-zona-central-eleva-peligro-incendios-n5465329"
+        },
+        {
+          "name": "Duplos",
+          "url": "https://duplos.cl/actualidad/calor-extremo-santiago-31-diciembre-2026-hasta-40-grados-region-metropolitana-ano-nuevo-2027/300205/2026/12/31/"
+        },
+        {
+          "name": "La Tercera",
+          "url": "https://www.latercera.com/nacional/noticia/se-esperan-hasta-36c-para-ano-nuevo-senapred-declara-alerta-amarilla-para-la-region-metropolitana-por-calor-intenso/"
+        },
+        {
+          "name": "Radio Paulina",
+          "url": "https://radiopaulina.cl/2026/12/30/calor-extremo-ano-nuevo-globos-de-los-deseos-confeti-metalico"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Do not eat these two foods: one cold pork meat and one pepper",
+        "bo": "ཁ་ལག་འདི་གཉིས་མ་མཆོད་རོགས་གནང་། ཕག་ཤ་གྲང་མོ་རིགས་གཅིག་དང་ཕོ་བ་རི་རིགས་གཅིག་རེད།"
+      },
+      "text": {
+        "en": "There is a new warning from the Ministry of Health of Chile, from 30 December. A dangerous germ, Listeria, was found in \"queso de cabeza\" made by Cecinas Hinojosa. This is a cold pork meat, not a cheese. It was sent to Talagante (Santiago region), Cartagena, Navidad, Rancagua and Las Cabras. Listeria is most dangerous for pregnant women, new babies, older people and people with long-term illness. The warning about Chiquilín mixed pepper also continues, for all of Chile. A poisonous seed may be inside it.",
+        "bo": "ཅི་ལིའི་འཕྲོད་བསྟེན་ལྷན་ཁང་གིས་ཟླ་ 12 ཚེས་ 30 ལ་ཉེན་བརྡ་གསར་པ་ཞིག་བཏང་བ་རེད། Cecinas Hinojosa ཟེར་བའི་བཟོ་གྲྭས་བཟོས་པའི་ \"queso de cabeza\" ནང་ལ་ལིས་ཊེ་རི་ཡ་ (Listeria) ཟེར་བའི་ནད་འབུ་ཉེན་ཁ་ཅན་ཞིག་རྙེད་འདུག དེ་ཕག་ཤ་གྲང་མོ་ཞིག་རེད། ཕྱུར་བ་མ་རེད། དེ་ཊ་ལ་གན་ཊེ་ (Talagante, སན་ཊི་ཡ་གོའི་ས་ཁུལ) དང་། ཀར་ཊ་ཧེ་ན་ (Cartagena)། ན་བི་དཱད་ (Navidad)། རན་ཀ་གུ་ཝ་ (Rancagua)། ལས་ཀ་བ་རས་ (Las Cabras) བཅས་ལ་བསྐྱལ་བ་རེད། ནད་འབུ་འདི་སྦྲུམ་མ་དང་། ཕྲུ་གུ་སྐྱེས་མ་ཐག་པ། བགྲེས་སོང་། ནད་གཅོང་ཡོད་པའི་མི་བཅས་ལ་ཉེན་ཁ་ཆེ་ཤོས་རེད། ཕོ་བ་རི་ (pepper) Chiquilín གྱི་ཉེན་བརྡ་ཡང་ཅི་ལི་ཡོངས་ལ་ད་དུང་ཡོད་རེད། དེའི་ནང་ལ་དུག་ཡོད་པའི་ས་བོན་ཡོད་སྲིད།"
+      },
+      "do": {
+        "en": "Do not eat queso de cabeza from Cecinas Hinojosa, lots 4951090201268 and 4951090201265. It is often sold in slices, so you may not see the lot. If you do not know where it comes from, throw it away. Do not eat Chiquilín mixed pepper (35 g grinder), lot 610140. Did you eat one of these, and do you now have fever, vomiting, stomach pain or diarrhoea? Go to a health centre at once. With the pepper, diarrhoea can start 3 or 4 days later.",
+        "bo": "Cecinas Hinojosa ཡི་ queso de cabeza ཨང་གྲངས་ (lot) 4951090201268 དང་ 4951090201265 མ་མཆོད་རོགས་གནང་། དེ་མང་ཆེ་བ་དུམ་བུ་བཟོས་ནས་འཚོང་གི་ཡོད་རེད། དེར་བརྟེན་ཨང་གྲངས་མཐོང་རྒྱུ་མེད་སྲིད། ག་ནས་ཡོང་བ་མ་མཁྱེན་ན་གཡུག་རོགས་གནང་། ཕོ་བ་རི་ Chiquilín (འཐག་ཆས་ 35 g) ཨང་གྲངས་ 610140 མ་མཆོད་རོགས་གནང་། འདི་གཉིས་ནས་གཅིག་མཆོད་རྗེས་ཚ་བ་རྒྱས་པ། ཡང་ན་སྐྱུག་པ་སྐྱུགས་པ། ཡང་ན་གྲོད་ཁོག་སྙུང་བ། ཡང་ན་གྲོད་ཁོག་བཤལ་བ་བྱུང་ན། ལམ་སང་སྨན་ཁང་ལ་ཕེབས་རོགས་གནང་། ཕོ་བ་རི་མཆོད་ན་ཉིན་ 3 ཡང་ན་ 4 རྗེས་ལ་གཞི་ནས་གྲོད་ཁོག་བཤལ་སྲིད།"
+      },
+      "date": "2026-12-30",
+      "sources": [
+        {
+          "name": "T13",
+          "url": "https://www.t13.cl/noticia/nacional/minsal-emite-alerta-alimentaria-queso-cabeza-distribuido-tres-regiones-revisa-m-31-12-2026"
+        },
+        {
+          "name": "Sabes",
+          "url": "https://sabes.cl/2026/12/30/emiten-alerta-alimentaria-por-queso-de-cabeza-contaminado-minsal-detecto-listeria-en-productos-comercializados"
+        },
+        {
+          "name": "Ministry of Health of Chile",
+          "url": "https://www.minsal.cl/minsal-informa-alerta-alimentaria-internacional-por-presencia-de-semilla-toxica-abrus-precatorius-en-pimienta-marca-chiquilin/"
+        },
+        {
+          "name": "The Clinic",
+          "url": "https://www.theclinic.cl/2026/12/29/minsal-informa-de-alerta-alimentaria-internacional-por-presencia-de-semilla-toxica-en-una-marca-de-pimienta-comercializada-en-chile"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Shops close early today, and most are closed tomorrow",
+        "bo": "དེ་རིང་ཚོང་ཁང་སྔ་པོ་སྒོ་རྒྱག་གི་རེད། སང་ཉིན་ཚོང་ཁང་མང་ཆེ་བ་སྒོ་ཕྱེ་གི་མ་རེད།"
+      },
+      "text": {
+        "en": "Big supermarkets in Chile close today, 31 December, between 18:00 and 19:30. Tomorrow, 1 January, is a holiday for all of Chile. By law, supermarkets and most shops must stay closed all day. Petrol stations and emergency pharmacies can open. Bank offices are closed today and tomorrow, but bank apps and cash machines work. In Santiago, Metro Lines 1 and 3 will run until 01:00 tonight, but only at some stations.",
+        "bo": "དེ་རིང་ཟླ་ 12 ཚེས་ 31 ལ་ཅི་ལིའི་ཚོང་ཁང་ཆེན་པོ་ཚོས་ཆུ་ཚོད་ 18:00 ནས་ 19:30 བར་སྒོ་རྒྱག་གི་རེད། སང་ཉིན་ཟླ་ 1 ཚེས་ 1 ཅི་ལི་ཡོངས་ཀྱི་གུང་སང་རེད། ཁྲིམས་ལྟར་ཚོང་ཁང་ཆེན་པོ་དང་ཚོང་ཁང་མང་ཆེ་བ་ཉིན་གང་སྒོ་ཕྱེ་ཆོག་གི་མ་རེད། རྡོ་སྣུམ་ས་ཚིགས་དང་ཛ་དྲག་གི་སྨན་ཚོང་ཁང་སྒོ་ཕྱེ་ཆོག་གི་རེད། དངུལ་ཁང་དེ་རིང་དང་སང་ཉིན་སྒོ་ཕྱེ་གི་མ་རེད། འོན་ཀྱང་དངུལ་ཁང་གི་མཉེན་ཆས་ (app) དང་དངུལ་འདོན་འཕྲུལ་འཁོར་ (ATM) བེད་སྤྱོད་བཏང་ན་འགྲིག་གི་རེད། སན་ཊི་ཡ་གོའི་ས་འོག་མེ་འཁོར་ (Metro) ལམ་ཐིག་ 1 དང་ 3 དོ་དགོང་ཆུ་ཚོད་ 01:00 བར་འགྲོ་གི་རེད། འོན་ཀྱང་འབབ་ཚུགས་ཁ་ཤས་མ་གཏོགས་སྒོ་ཕྱེ་གི་མ་རེད།"
+      },
+      "do": {
+        "en": "Buy food, water and medicine today before 18:00. If you need a bank office, wait until Monday 4 January.",
+        "bo": "དེ་རིང་ཆུ་ཚོད་ 18:00 གོང་ལ་ཞལ་ལག་དང་། ཆབ། སྨན་བཅས་གཟིགས་རོགས་གནང་། དངུལ་ཁང་ལ་ཕེབས་དགོས་ན་གཟའ་ཟླ་བ་ཟླ་ 1 ཚེས་ 4 བར་སྒུག་རོགས་གནང་།"
+      },
+      "date": "2026-12-31",
+      "ongoing": true,
+      "sources": [
+        {
+          "name": "Canal 9 Bío Bío",
+          "url": "https://www.canal9.cl/episodios/2026/12/31/ultima-compra-del-ano-revisa-a-que-hora-cierra-tu-supermercado-hoy-y-que-estara-abierto-el-1-de-enero"
+        },
+        {
+          "name": "Meganoticias",
+          "url": "https://www.meganoticias.cl/dato-util/539632-hasta-que-hora-abre-santa-isabel-31-diciembre-ano-nuevo-horario-31-12-2026.html"
+        },
+        {
+          "name": "The Clinic",
+          "url": "https://www.theclinic.cl/2026/12/30/hasta-que-hora-hay-metro-conoce-la-disponibilidad-y-los-horarios-del-transporte-publico-en-ano-nuevo"
+        },
+        {
+          "name": "Chilevisión",
+          "url": "https://www.chilevision.cl/noticias/te-ayuda/feriado-bancario-este-es-el-ultimo-dia-habil-para-hacer-tramites-en-sucursales-durante-2026/"
+        },
+        {
+          "name": "Canal 13",
+          "url": "https://www.13.cl/programas/noticias-13/servicios/habra-feriado-bancario-este-2026-asi-funcionaran-los-bancos-el"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Tap water in Santiago is safe, but some people should be careful with lettuce",
+        "bo": "སན་ཊི་ཡ་གོའི་ཁྱིམ་གྱི་འཐུང་ཆུ་བདེ་འཇགས་རེད། འོན་ཀྱང་མི་ཁ་ཤས་ཀྱིས་ལེ་ཊུས་ (lettuce) ལ་གཟབ་གཟབ་བྱེད་དགོས་རེད།"
+      },
+      "text": {
+        "en": "Dirty water from a copper mine went into the Mapocho river in Santiago. The Ministry of Health says the water in homes is safe to drink. Six drinking water plants are still closed, and there is no opening date yet. The east of the city uses other water. Some farms use the river to water vegetables. In a test, one lettuce had too much copper. Lettuce sales are allowed again, except from one farm in María Pinto. Government food experts say the risk is very low. The Medical Association of Chile still prefers frozen vegetables for some people. It is waiting for new test results.",
+        "bo": "ཟངས་ཀྱི་གཏེར་ཁ་ཞིག་ནས་ཆུ་བཙོག་པ་སན་ཊི་ཡ་གོའི་མ་པོ་ཅོ་ (Mapocho) གཙང་པོའི་ནང་ཤོར་འདུག འཕྲོད་བསྟེན་ལྷན་ཁང་གིས་ཁྱིམ་ནང་གི་ཆུ་བཏུང་ན་འགྲིག་གི་རེད་ཅེས་བཤད་འདུག འཐུང་ཆུའི་བཟོ་གྲྭ་དྲུག་གི་སྒོ་ད་དུང་བརྒྱབ་ནས་བཞག་འདུག སྒོ་ག་དུས་ཕྱེ་རྒྱུ་ད་དུང་བཤད་མི་འདུག དེར་བརྟེན་གྲོང་ཁྱེར་གྱི་ཤར་ཕྱོགས་ལ་ས་ཆ་གཞན་གྱི་ཆུ་ཡོང་གི་ཡོད་རེད། ཞིང་ཁ་ཁ་ཤས་ཀྱིས་གཙང་པོ་འདིའི་ཆུ་སྔོ་ཚལ་ལ་གཏོང་གི་ཡོད་པ་རེད། བརྟག་དཔྱད་སྐབས་ལེ་ཊུས་གཅིག་ལ་ཟངས་མང་དྲགས་འདུག ད་ལྟ་ལེ་ཊུས་ཡང་བསྐྱར་འཚོང་ཆོག་གི་རེད། འོན་ཀྱང་མ་རི་ཡ་པིན་ཊོ་ (María Pinto) ཡི་ཞིང་ཁ་གཅིག་གི་ལེ་ཊུས་འཚོང་ཆོག་གི་མ་རེད། གཞུང་གི་ཁ་ལག་གི་མཁས་པ་ཚོས་ཉེན་ཁ་ཧ་ཅང་ཆུང་ཆུང་རེད་ཅེས་བཤད་འདུག ཅི་ལིའི་སྨན་པའི་ཚོགས་པས་མི་ཁ་ཤས་ཀྱིས་འཁྱགས་སྔོ་ཚལ་བཟས་ན་ཡག་པ་རེད་ཅེས་ད་དུང་བཤད་ཀྱི་འདུག ཚོགས་པ་དེས་བརྟག་དཔྱད་གསར་པའི་གྲུབ་འབྲས་ལ་སྒུག་གི་ཡོད་རེད།"
+      },
+      "do": {
+        "en": "You can drink tap water. Do not touch or use water from the Mapocho or San Francisco rivers. Do not buy lettuce if the label does not say where it was grown. Babies, pregnant women, and older people with long-term illness: frozen vegetables are a better choice. Wash all vegetables with tap water. But Laura Börgel (poison expert, University of Chile) says washing does not take the metal out.",
+        "bo": "ཁྱིམ་གྱི་ཆབ་མཆོད་ན་འགྲིག་གི་རེད། མ་པོ་ཅོ་དང་སན་ཕ་རན་སིས་ཀོ་གཙང་པོའི་ཆུ་ལ་མ་རེག་རོགས་གནང་། བེད་སྤྱོད་ཀྱང་མ་གནང་རོགས། ཐུམ་སྒྲིལ་གྱི་ཁ་བྱང་ལ་ག་ནས་ཡོང་བ་མ་བྲིས་ན་ལེ་ཊུས་དེ་མ་གཟིགས་རོགས་གནང་། ཕྲུ་གུ་ཆུང་ཆུང་དང་། སྦྲུམ་མ། ནད་གཅོང་ཡོད་པའི་བགྲེས་སོང་བཅས་ཀྱིས་འཁྱགས་སྔོ་ཚལ་མཆོད་ན་ཡག་པ་རེད། སྔོ་ཚལ་ཚང་མ་ཁྱིམ་གྱི་ཆབ་ཀྱིས་བསིལ་རོགས་གནང་། འོན་ཀྱང་ལའུ་ར་བོར་ཇེལ་ (ཅི་ལིའི་སློབ་གྲྭ་ཆེན་མོའི་དུག་གི་མཁས་པ) ཡིས་ཆུས་བཀྲུས་ནས་ལྕགས་རིགས་དེ་འདོན་ཐུབ་ཀྱི་མ་རེད་ཅེས་བཤད་འདུག"
+      },
+      "date": "2026-12-29",
+      "ongoing": true,
+      "sources": [
+        {
+          "name": "Duplos",
+          "url": "https://duplos.cl/actualidad/aguas-andinas-seis-plantas-cerradas-mapocho-agua-potable-las-condes-vitacura-lo-barnechea/300070/2026/12/31/"
+        },
+        {
+          "name": "Cooperativa",
+          "url": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/aguas-andinas-mantendra-paralizadas-seis-plantas-pese-a-mejoria-en-la/2026-12-29/154615.html"
+        },
+        {
+          "name": "La Tercera",
+          "url": "https://www.latercera.com/nacional/noticia/colmed-mantiene-recomendacion-de-preferir-verduras-congeladas-en-la-poblacion-de-riesgo-hasta-conocer-nuevos-resultados-de-analisis/"
+        },
+        {
+          "name": "REDIMIN",
+          "url": "https://www.redimin.cl/minsal-levanta-prohibicion-de-venta-de-lechugas-regadas-con-aguas-del-mapocho-salvo-en-un-predio"
+        },
+        {
+          "name": "Meganoticias",
+          "url": "https://meganoticias.cl/nacional/539454-toxicologa-riesgos-consumir-lechuga-agua-contaminada-mapocho-24-12-2026.html"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Many people have the flu now",
+        "bo": "ད་ལྟ་མི་མང་པོར་ཆམ་རིམས་ཕོག་འདུག"
+      },
+      "text": {
+        "en": "There is much more flu (influenza A) in Chile than is normal in summer. Doctors found 913 cases in one week. In the same week last year there were 376. The flu can be serious for older people, small children and pregnant women. It can also be serious for people with a long-term illness.",
+        "bo": "ཅི་ལིར་དབྱར་ཁར་ཆམ་རིམས་ནམ་རྒྱུན་ལས་མང་བ་འདུག བདུན་ཕྲག་གཅིག་ནང་མི་ 913 ལ་ཕོག་འདུག ན་ནིང་གི་བདུན་ཕྲག་དེར་མི་ 376 ལ་ཕོག་པ་རེད། བགྲེས་སོང་དང་། ཕྲུ་གུ་ཆུང་ཆུང་། སྦྲུམ་མ། ནད་གཅོང་ཡོད་པའི་མི་བཅས་ལ་ཉེན་ཁ་ཆེ་བ་ཡོད་པ་རེད།"
+      },
+      "do": {
+        "en": "Wash your hands often and open the windows. Use a mask if you are sick. See a doctor quickly if it is hard to breathe or your chest hurts. Are you 60 or older, without a flu vaccine this year? The Ministry of Health asks you to get one.",
+        "bo": "ཕྱག་ཡང་ཡང་བསིལ་རོགས་གནང་། སྒེའུ་ཁུང་ཕྱེ་རོགས་གནང་། སྙུང་གཞི་ཡོད་ན་ཁ་རས་གྱོན་རོགས་གནང་། དབུགས་གཏོང་ཁག་པོ་བྱུང་ན། ཡང་ན་བྲང་ཁོག་སྙུང་ན་མགྱོགས་པོ་སྨན་པ་བསྟེན་རོགས་གནང་། འཕྲོད་བསྟེན་ལྷན་ཁང་གིས་ད་ལོ་ཆམ་རིམས་ཀྱི་སྔོན་འགོག་སྨན་ཁབ་མ་བརྒྱབ་པའི་ལོ་ 60 ཡན་གྱི་མི་ཚོས་སྨན་ཁབ་རྒྱག་དགོས་རེད་ཅེས་བཤད་འདུག"
+      },
+      "date": "2026-12-28",
+      "ongoing": true,
+      "sources": [
+        {
+          "name": "La Tercera",
+          "url": "https://www.latercera.com/tendencias/noticia/es-algo-totalmente-anormal-los-sintomas-de-la-influenza-a-la-enfermedad-que-aumenta-sus-casos-en-chile/"
+        },
+        {
+          "name": "Cooperativa",
+          "url": "https://www.cooperativa.cl/noticias/pais/salud/enfermedades-respiratorias/minsal-reporto-inusual-alza-de-circulacion-de-virus-respiratorios/2026-12-18/161654.html"
+        }
+      ]
+    }
+  ],
+  "chile": [
+    {
+      "title": {
+        "en": "More than one million people in Chile have no job",
+        "bo": "ཅི་ལིར་མི་ས་ཡ་གཅིག་ལས་མང་བར་ལས་ཀ་མེད་པ་རེད།"
+      },
+      "text": {
+        "en": "The National Statistics Institute of Chile gave new numbers on 30 December. From September to November, 9.7% of workers had no job. The number before was 10%, the highest since the Covid pandemic. So it is a little better now. But it is still 1.3 points higher than one year ago. This matters because it is harder for many families to find work and pay their costs.",
+        "bo": "ཅི་ལིའི་རྒྱལ་ཡོངས་གྲངས་ཐོ་ཁང་ (National Statistics Institute) གིས་ཟླ་ 12 ཚེས་ 30 ལ་གྲངས་ཀ་གསར་པ་བསྒྲགས་པ་རེད། ཟླ་ 9 པ་ནས་ཟླ་ 11 པའི་བར་ལས་མི་བརྒྱ་ཆ་ 9.7 ལ་ལས་ཀ་མེད་པ་རེད། དེའི་སྔོན་ལ་བརྒྱ་ཆ་ 10 རེད། དེ་ཀོ་བིད་ (Covid) ནད་ཡམས་ནས་བཟུང་མཐོ་ཤོས་རེད། དེར་བརྟེན་ད་ལྟ་ཏོག་ཙམ་ཡག་ཏུ་ཕྱིན་འདུག འོན་ཀྱང་ན་ནིང་ལས་བརྒྱ་ཆ་ 1.3 མཐོ་བ་རེད། གལ་ཆེན་པོ་རེད། གང་ཡིན་ཟེར་ན་ཁྱིམ་ཚང་མང་པོར་ལས་ཀ་འཚོལ་རྒྱུ་དང་འགྲོ་གྲོན་སྤྲོད་རྒྱུ་ཁག་པོ་བྱུང་འདུག"
+      },
+      "date": "2026-12-30",
+      "sources": [
+        {
+          "name": "BioBioChile",
+          "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/30/el-desempleo-llega-al-97-y-mas-de-un-millon-de-personas-siguen-sin-trabajo-en-chile.shtml"
+        },
+        {
+          "name": "Infobae / EFE",
+          "url": "https://www.infobae.com/america/agencias/2026/12/30/el-desempleo-en-chile-marca-97-y-mas-de-un-millon-de-personas-siguen-sin-trabajo/"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "title": {
+        "en": "Russia and Ukraine start a two-day New Year pause in the war",
+        "bo": "ཨུ་རུ་སུ་དང་ཡུ་ཀརེན་གྱིས་ལོ་གསར་སྐབས་ཉིན་གཉིས་རིང་དམག་མཚམས་འཇོག་འགོ་ཚུགས་འདུག"
+      },
+      "text": {
+        "en": "The pause began at midnight, Moscow time. On Wednesday each side sent home 350 prisoners of war. More prisoners were due to go home today. But there were deadly attacks just before the pause. Alexander Khinshtein (Governor of Kursk, Russia) said a Ukrainian drone attack killed 19 people in Lgov. Russian attacks cut water and power in parts of Kyiv, the capital of Ukraine. New peace talks may take place in January in Abu Dhabi, but the big problems are not solved.",
+        "bo": "དམག་མཚམས་དེ་མོ་སི་ཀོའི་ (Moscow) མཚན་དཀྱིལ་ནས་འགོ་ཚུགས་པ་རེད། གཟའ་ལྷག་པར་ཕྱོགས་རེས་དམག་གི་བཙོན་པ་ 350 རང་ཁྱིམ་ལ་བཏང་བ་རེད། དེ་རིང་ཡང་བཙོན་པ་གཞན་གཏོང་རྩིས་ཡོད་རེད། འོན་ཀྱང་དམག་མཚམས་ཀྱི་གོང་ཙམ་ལ་མི་འདས་པའི་དམག་རྒོལ་བྱུང་འདུག ཨ་ལེག་སན་ཌར་ཁིན་ཤི་ཊེན་ (ཨུ་རུ་སུའི་ཀུར་སིཀ་ (Kursk) ས་ཁུལ་གྱི་སྤྱི་ཁྱབ) ཀྱིས་ཡུ་ཀརེན་གྱི་མི་མེད་གནམ་གྲུས་ (drone) ལི་གོབ་ (Lgov) གྲོང་ཁྱེར་ལ་མི་ 19 བསད་པ་རེད་ཅེས་བཤད་འདུག ཨུ་རུ་སུའི་དམག་རྒོལ་གྱིས་ཡུ་ཀརེན་གྱི་རྒྱལ་ས་ཀིབ་ (Kyiv) ཀྱི་ས་ཆ་ཁ་ཤས་ལ་ཆུ་དང་གློག་ཆད་འདུག ཟླ་ 1 པར་ཨ་བུ་ཌྷ་བི་ (Abu Dhabi) ལ་ཞི་བདེའི་གྲོས་མོལ་གསར་པ་ཡོང་སྲིད། འོན་ཀྱང་དཀའ་ངལ་ཆེན་པོ་ཚོ་ད་དུང་སེལ་མི་འདུག"
+      },
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "name": "KPBS / AP",
+          "url": "https://www.kpbs.org/news/international/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "More ships are attacked near Iran, and a sailor is dead",
+        "bo": "ཨི་རན་དང་ཉེ་བའི་མཚོ་ལ་གྲུ་གཟིངས་གཞན་ལ་དམག་རྒོལ་བྱས་འདུག གྲུ་པ་གཅིག་འདས་འདུག"
+      },
+      "text": {
+        "en": "Two more oil ships were hit on 30 December, says a British sea safety office. One was in the Strait of Hormuz, a narrow sea near Iran. The other was near Saudi Arabia. Their crews are safe, and it is not known who attacked them. In another attack near Hormuz, a drone killed a sailor from India. The United States and Iran are in conflict, and US ships stop Iran's oil. Iran says it will not talk until this ends. Much of the world's oil passes here, so prices can rise in many countries. For now, oil costs about $88 a barrel (159 litres).",
+        "bo": "དབྱིན་ཇིའི་མཚོ་ཐོག་བདེ་འཇགས་ལས་ཁུངས་ཀྱིས་ཟླ་ 12 ཚེས་ 30 ལ་རྡོ་སྣུམ་སྐྱེལ་བའི་གྲུ་གཟིངས་གཞན་གཉིས་ལ་སྐྱོན་ཕོག་པ་རེད་ཅེས་བཤད་འདུག གཅིག་ཧོར་མུཛ་ (Hormuz) མཚོ་འགག་ལ་རེད། དེ་ཨི་རན་དང་ཉེ་བའི་མཚོ་དོག་པོ་ཞིག་རེད། གཞན་དེ་སའུ་དི་ཨ་ར་བི་ཡ་ (Saudi Arabia) དང་ཉེ་བའི་ས་ལ་རེད། གྲུ་པ་ཚོ་བདེ་འཇགས་རེད། སུས་དམག་རྒོལ་བྱས་པ་ཤེས་ཀྱི་ཡོད་མ་རེད། ཧོར་མུཛ་དང་ཉེ་བའི་དམག་རྒོལ་གཞན་ཞིག་གི་ནང་མི་མེད་གནམ་གྲུས་ (drone) རྒྱ་གར་གྱི་གྲུ་པ་གཅིག་བསད་པ་རེད། ཨ་མེ་རི་ཀ་དང་ཨི་རན་དབར་འཁྲུག་པ་ཡོད་རེད། ཨ་མེ་རི་ཀའི་དམག་གྲུས་ཨི་རན་གྱི་རྡོ་སྣུམ་བཀག་གི་ཡོད་རེད། ཨི་རན་གྱིས་དེ་མཚམས་མ་བཞག་གོང་ལ་གྲོས་མོལ་བྱེད་ཀྱི་མ་རེད་ཅེས་བཤད་འདུག འཛམ་གླིང་གི་རྡོ་སྣུམ་མང་པོ་འདི་ནས་འགྲོ་གི་ཡོད་རེད། དེར་བརྟེན་རྒྱལ་ཁབ་མང་པོར་གོང་འཕར་སྲིད། ད་ལྟ་རྡོ་སྣུམ་ཟོམ་གཅིག་ལ་ (ལི་ཊར་ 159) ཨ་མེ་རི་ཀའི་སྒོར་ 88 ཙམ་རེད།"
+      },
+      "date": "2026-12-30",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"
+        },
+        {
+          "name": "MarineLink / Reuters",
+          "url": "https://www.marinelink.com/news/oil-prices-remain-steady-despite-renewed-545391"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Cuba says it will not give in to the United States",
+        "bo": "ཀུ་བས་ཨ་མེ་རི་ཀར་མགོ་སྒུར་གྱི་མ་རེད་ཅེས་བཤད་འདུག"
+      },
+      "text": {
+        "en": "The United States attacked a place for building ships in Havana, the capital of Cuba, on Monday. Miguel Díaz-Canel (President of Cuba) says Cuba will not surrender. He says Cuba's weapons were never a danger to the United States. Donald Trump (President of the United States) says there are good talks with Cuba. But a Cuban diplomat (government representative) says there is no negotiation. Trump says he may attack again. China, Russia and Britain criticised the attack at the United Nations. A longer conflict could affect all of Latin America.",
+        "bo": "གཟའ་ཟླ་བར་ཨ་མེ་རི་ཀས་ཀུ་བའི་རྒྱལ་ས་ཧ་བ་ན་ (Havana) ལ་གྲུ་གཟིངས་བཟོ་སའི་ས་ཆ་ཞིག་ལ་དམག་རྒོལ་བྱས་པ་རེད། མི་གེལ་ཌི་ཡཱས་ཀ་ནེལ་ (ཀུ་བའི་སྲིད་འཛིན) གྱིས་ཀུ་བས་མགོ་སྒུར་གྱི་མ་རེད་ཅེས་བཤད་འདུག ཁོང་གིས་ཀུ་བའི་མཚོན་ཆས་ཨ་མེ་རི་ཀར་ཉེན་ཁ་ནམ་ཡང་བཟོས་མེད་ཅེས་བཤད་འདུག ཌོ་ནལ་ཊོམ་ཕི་ (ཨ་མེ་རི་ཀའི་སྲིད་འཛིན) ཡིས་ཀུ་བ་དང་གྲོས་མོལ་ཡག་པོ་བྱེད་ཀྱི་ཡོད་རེད་ཅེས་བཤད་འདུག འོན་ཀྱང་ཀུ་བའི་གཞུང་ཚབ་ཅིག་གིས་གྲོས་མོལ་ཡོད་མ་རེད་ཅེས་བཤད་འདུག ཊོམ་ཕི་ཡིས་དམག་རྒོལ་ཡང་བསྐྱར་བྱེད་སྲིད་ཅེས་བཤད་འདུག རྒྱ་ནག་དང་། ཨུ་རུ་སུ། དབྱིན་ཇི་བཅས་ཀྱིས་མཉམ་སྦྲེལ་རྒྱལ་ཚོགས་ནང་དམག་རྒོལ་དེར་སྐྱོན་བརྗོད་བྱས་འདུག འཁྲུག་པ་འདི་རིང་པོ་བྱུང་ན་ལ་ཊིན་ཨ་མེ་རི་ཀ་ཡོངས་ལ་གནོད་སྲིད།"
+      },
+      "date": "2026-12-30",
+      "sources": [
+        {
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626"
+        },
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
+        }
+      ]
+    }
+  ]
+}
