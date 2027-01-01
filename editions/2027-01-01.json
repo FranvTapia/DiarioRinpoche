@@ -1,0 +1,272 @@
+{
+  "date": "2027-01-01",
+  "important": [
+    {
+      "title": {
+        "en": "Today is the last very hot day: Santiago can reach 33°C",
+        "bo": "དེ་རིང་ཚ་བ་ཧ་ཅང་ཆེན་པོའི་ཉིན་མཐའ་མ་རེད། སན་ཊི་ཡ་གོར་ 33°C བར་སླེབས་སྲིད།"
+      },
+      "text": {
+        "en": "Today, Friday, Santiago can reach about 33°C. Chilean weather experts say this is the last day of these very hot days. It will get cooler slowly. Saturday can reach 32°C, and Sunday and Monday 31°C. The south of Chile is hotter today. It can reach 37°C between La Araucanía and Los Lagos. On 28 December the government gave a yellow heat alert for all of the Santiago region. It has no fixed end date.",
+        "bo": "དེ་རིང་གཟའ་པ་སངས་ལ་སན་ཊི་ཡ་གོར་ 33°C ཙམ་བར་སླེབས་སྲིད། ཅི་ལིའི་གནམ་གཤིས་ཀྱི་མཁས་པ་ཚོས་དེ་རིང་ཚ་བ་ཧ་ཅང་ཆེན་པོའི་ཉིན་མཐའ་མ་རེད་ཅེས་བཤད་འདུག ག་ལེར་བསིལ་དུ་འགྲོ་གི་རེད། གཟའ་སྤེན་པར་ 32°C བར་སླེབས་སྲིད། གཟའ་ཉི་མ་དང་གཟའ་ཟླ་བར་ 31°C བར་སླེབས་སྲིད། དེ་རིང་ཅི་ལིའི་ལྷོ་ཕྱོགས་ལ་ཚ་བ་ཆེ་བ་རེད། ལ་ཨ་རའུ་ཀ་ནི་ཡ་ (La Araucanía) ནས་ལོས་ལ་གོས་ (Los Lagos) བར་ལ་ 37°C བར་སླེབས་སྲིད། གཞུང་གིས་ཟླ་ 12 ཚེས་ 28 ལ་སན་ཊི་ཡ་གོའི་ས་ཁུལ་ཡོངས་ལ་ཚ་བའི་ཉེན་བརྡ་སེར་པོ་བཏང་བ་རེད། དེ་ག་དུས་རྫོགས་རྒྱུ་གཏན་འཁེལ་བཤད་མི་འདུག"
+      },
+      "do": {
+        "en": "Drink water often. Stay in a cool place or in the shade. Do not do hard work or exercise in the sun in the middle of the day. If someone is confused or faints in the heat, call 131 (ambulance) and cool the person.",
+        "bo": "ཆབ་ཡང་ཡང་མཆོད་རོགས་གནང་། ས་བསིལ་པོའམ་གྲིབ་མའི་ནང་བཞུགས་རོགས་གནང་། ཉིན་གུང་ལ་ཉི་མའི་འོག་ལ་ཕྱག་ལས་ལྗིད་པོ་དང་ལུས་རྩལ་མ་གནང་རོགས། ཚ་བའི་རྐྱེན་གྱིས་མི་ཞིག་མགོ་འཁོར་བའམ་བརྒྱལ་བ་བྱུང་ན། 131 (སྨན་པའི་རླངས་འཁོར) ལ་ཁ་པར་གནང་རོགས། མི་དེའི་གཟུགས་པོ་བསིལ་པོ་བཟོ་རོགས་གནང་།"
+      },
+      "date": "2026-12-31",
+      "ongoing": true,
+      "sources": [
+        {
+          "name": "Megatiempo",
+          "url": "https://www.megatiempo.cl/pronostico/15946-tiempo-santiago-proximos-dias-enero-2027-1ab.html"
+        },
+        {
+          "name": "El Desconcierto",
+          "url": "https://eldesconcierto.cl/actualidad/calor-extremo-chile-santiago-bordea-los-37-c-y-el-sur-tendra-maximas-37-c-ano-nuevo-n5465381"
+        },
+        {
+          "name": "CNN Chile",
+          "url": "https://www.cnnchile.com/pais/senapred-decreta-alerta-amarilla-en-la-region-metropolitana-por-calor-intenso-temperaturas-extremas-se-extenderan-hasta-ano-nuevo/"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Today is a holiday: most shops and all banks are closed",
+        "bo": "དེ་རིང་གུང་སང་རེད། ཚོང་ཁང་མང་ཆེ་བ་དང་དངུལ་ཁང་ཚང་མ་སྒོ་ཕྱེ་གི་མ་རེད།"
+      },
+      "text": {
+        "en": "Today, 1 January, is a holiday in all of Chile. By law, supermarkets and big shops must stay closed all day. Petrol stations, emergency pharmacies and restaurants can open. Small shops can open if the owner or the owner's family works there. This rule is only for today. Bank offices open again on Monday 4 January, but bank apps and cash machines work.",
+        "bo": "དེ་རིང་ཟླ་ 1 ཚེས་ 1 ཅི་ལི་ཡོངས་ཀྱི་གུང་སང་རེད། ཁྲིམས་ལྟར་ཚོང་ཁང་ཆེན་པོ་ཚོས་ཉིན་གང་སྒོ་ཕྱེ་ཆོག་གི་མ་རེད། རྡོ་སྣུམ་ས་ཚིགས་དང་། ཛ་དྲག་གི་སྨན་ཚོང་ཁང་། ཟ་ཁང་བཅས་སྒོ་ཕྱེ་ཆོག་གི་རེད། ཚོང་ཁང་ཆུང་ཆུང་ལ་བདག་པོའམ་ཁོང་གི་ནང་མིས་ལས་ཀ་བྱེད་ན་སྒོ་ཕྱེ་ཆོག་གི་རེད། སྒྲིག་གཞི་འདི་དེ་རིང་གཅིག་པུའི་ཆེད་རེད། དངུལ་ཁང་གཟའ་ཟླ་བ་ཟླ་ 1 ཚེས་ 4 ལ་ཡང་བསྐྱར་སྒོ་ཕྱེ་གི་རེད། འོན་ཀྱང་དངུལ་ཁང་གི་མཉེན་ཆས་ (app) དང་དངུལ་འདོན་འཕྲུལ་འཁོར་ (ATM) བེད་སྤྱོད་བཏང་ན་འགྲིག་གི་རེད།"
+      },
+      "do": {
+        "en": "If you need medicine today, look for an emergency pharmacy (\"farmacia de turno\"). If you need food today, look for a small family shop. If you need a bank office, wait until Monday 4 January.",
+        "bo": "དེ་རིང་སྨན་དགོས་ན་ཛ་དྲག་གི་སྨན་ཚོང་ཁང་ (\"farmacia de turno\") ལ་ཕེབས་རོགས་གནང་། དེ་རིང་ཞལ་ལག་དགོས་ན་ནང་མིས་ལས་ཀ་བྱེད་པའི་ཚོང་ཁང་ཆུང་ཆུང་ལ་ཕེབས་རོགས་གནང་། དངུལ་ཁང་ལ་ཕེབས་དགོས་ན་གཟའ་ཟླ་བ་ཟླ་ 1 ཚེས་ 4 བར་སྒུག་རོགས་གནང་།"
+      },
+      "date": "2026-12-31",
+      "ongoing": true,
+      "sources": [
+        {
+          "name": "Meteored Chile",
+          "url": "https://www.meteored.cl/noticias/ocio/el-1-de-enero-es-feriado-irrenunciable-que-comercios-pueden-abrir-y-que-cambia-en-chile-desde-el-primer-dia.html"
+        },
+        {
+          "name": "Canal 9 Bío Bío",
+          "url": "https://www.canal9.cl/episodios/2026/12/31/ultima-compra-del-ano-revisa-a-que-hora-cierra-tu-supermercado-hoy-y-que-estara-abierto-el-1-de-enero"
+        },
+        {
+          "name": "Canal 13",
+          "url": "https://www.13.cl/programas/noticias-13/servicios/habra-feriado-bancario-este-2026-asi-funcionaran-los-bancos-el"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Do not eat these two foods: one cold pork meat and one pepper",
+        "bo": "ཁ་ལག་འདི་གཉིས་མ་མཆོད་རོགས་གནང་། ཕག་ཤ་གྲང་མོ་རིགས་གཅིག་དང་ཕོ་བ་རི་རིགས་གཅིག་རེད།"
+      },
+      "text": {
+        "en": "The Ministry of Health of Chile gave this warning on 30 December. A dangerous germ, Listeria, was found in \"queso de cabeza\" made by Cecinas Hinojosa. This is a cold pork meat, not a cheese. It was sent to Talagante (Santiago region), Cartagena, Navidad, Rancagua and Las Cabras. Listeria is most dangerous for pregnant women, new babies, older people and people with long-term illness. The warning about Chiquilín mixed pepper also continues, for all of Chile. A poisonous seed may be inside it.",
+        "bo": "ཅི་ལིའི་འཕྲོད་བསྟེན་ལྷན་ཁང་གིས་ཟླ་ 12 ཚེས་ 30 ལ་ཉེན་བརྡ་འདི་བཏང་བ་རེད། Cecinas Hinojosa ཟེར་བའི་བཟོ་གྲྭས་བཟོས་པའི་ \"queso de cabeza\" ནང་ལ་ལིས་ཊེ་རི་ཡ་ (Listeria) ཟེར་བའི་ནད་འབུ་ཉེན་ཁ་ཅན་ཞིག་རྙེད་འདུག དེ་ཕག་ཤ་གྲང་མོ་ཞིག་རེད། ཕྱུར་བ་མ་རེད། དེ་ཊ་ལ་གན་ཊེ་ (Talagante, སན་ཊི་ཡ་གོའི་ས་ཁུལ) དང་། ཀར་ཊ་ཧེ་ན་ (Cartagena)། ན་བི་དཱད་ (Navidad)། རན་ཀ་གུ་ཝ་ (Rancagua)། ལས་ཀ་བ་རས་ (Las Cabras) བཅས་ལ་བསྐྱལ་བ་རེད། ནད་འབུ་འདི་སྦྲུམ་མ་དང་། ཕྲུ་གུ་སྐྱེས་མ་ཐག་པ། བགྲེས་སོང་། ནད་གཅོང་ཡོད་པའི་མི་བཅས་ལ་ཉེན་ཁ་ཆེ་ཤོས་རེད། ཕོ་བ་རི་ (pepper) Chiquilín གྱི་ཉེན་བརྡ་ཡང་ཅི་ལི་ཡོངས་ལ་ད་དུང་ཡོད་རེད། དེའི་ནང་ལ་དུག་ཡོད་པའི་ས་བོན་ཡོད་སྲིད།"
+      },
+      "do": {
+        "en": "Do not eat queso de cabeza from Cecinas Hinojosa, lots 4951090201268 and 4951090201265. It is often sold in slices, so you may not see the lot. If you do not know where it comes from, throw it away. Do not eat Chiquilín mixed pepper (35 g grinder), lot 610140. Did you eat one of these, and do you now have fever, vomiting, stomach pain or diarrhoea? Go to a health centre at once. With the pepper, diarrhoea can start 3 or 4 days later.",
+        "bo": "Cecinas Hinojosa ཡི་ queso de cabeza ཨང་གྲངས་ (lot) 4951090201268 དང་ 4951090201265 མ་མཆོད་རོགས་གནང་། དེ་མང་ཆེ་བ་དུམ་བུ་བཟོས་ནས་འཚོང་གི་ཡོད་རེད། དེར་བརྟེན་ཨང་གྲངས་མཐོང་རྒྱུ་མེད་སྲིད། ག་ནས་ཡོང་བ་མ་མཁྱེན་ན་གཡུག་རོགས་གནང་། ཕོ་བ་རི་ Chiquilín (འཐག་ཆས་ 35 g) ཨང་གྲངས་ 610140 མ་མཆོད་རོགས་གནང་། འདི་གཉིས་ནས་གཅིག་མཆོད་རྗེས་ཚ་བ་རྒྱས་པ། ཡང་ན་སྐྱུག་པ་སྐྱུགས་པ། ཡང་ན་གྲོད་ཁོག་སྙུང་བ། ཡང་ན་གྲོད་ཁོག་བཤལ་བ་བྱུང་ན། ལམ་སང་སྨན་ཁང་ལ་ཕེབས་རོགས་གནང་། ཕོ་བ་རི་མཆོད་ན་ཉིན་ 3 ཡང་ན་ 4 རྗེས་ལ་གཞི་ནས་གྲོད་ཁོག་བཤལ་སྲིད།"
+      },
+      "date": "2026-12-30",
+      "sources": [
+        {
+          "name": "T13",
+          "url": "https://www.t13.cl/noticia/nacional/minsal-emite-alerta-alimentaria-queso-cabeza-distribuido-tres-regiones-revisa-m-31-12-2026"
+        },
+        {
+          "name": "Sabes",
+          "url": "https://sabes.cl/2026/12/30/emiten-alerta-alimentaria-por-queso-de-cabeza-contaminado-minsal-detecto-listeria-en-productos-comercializados"
+        },
+        {
+          "name": "Ministry of Health of Chile",
+          "url": "https://www.minsal.cl/minsal-informa-alerta-alimentaria-internacional-por-presencia-de-semilla-toxica-abrus-precatorius-en-pimienta-marca-chiquilin/"
+        },
+        {
+          "name": "The Clinic",
+          "url": "https://www.theclinic.cl/2026/12/29/minsal-informa-de-alerta-alimentaria-internacional-por-presencia-de-semilla-toxica-en-una-marca-de-pimienta-comercializada-en-chile"
+        }
+      ],
+      "ongoing": true
+    },
+    {
+      "title": {
+        "en": "New lettuce tests are below the legal limits, but some people should still be careful",
+        "bo": "ལེ་ཊུས་ (lettuce) ཀྱི་བརྟག་དཔྱད་གསར་པའི་ནང་ལྕགས་རིགས་ཁྲིམས་ཀྱི་ཚད་ལས་ཉུང་བ་འདུག འོན་ཀྱང་མི་ཁ་ཤས་ཀྱིས་ད་དུང་གཟབ་གཟབ་བྱེད་དགོས་རེད།"
+      },
+      "text": {
+        "en": "Dirty water from a copper mine went into the Mapocho river in Santiago. The University of Chile tested 11 lettuces from farms in Curacaví and María Pinto, near the city. On 31 December the Ministry of Health said people can eat lettuce. But all the samples are from one day, 21 December. The university also found too much manganese (a metal) in farm water in Curacaví. It was more than 12 times the limit. The university asks for care, especially for pregnant women and children under five. The last advice we found from the Medical Association of Chile is frozen vegetables for people at higher risk. The Ministry of Health says tap water in homes is safe.",
+        "bo": "ཟངས་ཀྱི་གཏེར་ཁ་ཞིག་ནས་ཆུ་བཙོག་པ་སན་ཊི་ཡ་གོའི་མ་པོ་ཅོ་ (Mapocho) གཙང་པོའི་ནང་ཤོར་འདུག ཅི་ལིའི་སློབ་གྲྭ་ཆེན་མོས་གྲོང་ཁྱེར་དང་ཉེ་བའི་ཀུ་ར་ཀ་བི་ (Curacaví) དང་མ་རི་ཡ་པིན་ཊོ་ (María Pinto) ཡི་ཞིང་ཁའི་ལེ་ཊུས་ 11 བརྟག་དཔྱད་བྱས་པ་རེད། ཟླ་ 12 ཚེས་ 31 ལ་འཕྲོད་བསྟེན་ལྷན་ཁང་གིས་ལེ་ཊུས་བཟས་ན་འགྲིག་གི་རེད་ཅེས་བཤད་པ་རེད། འོན་ཀྱང་བརྟག་དཔྱད་ཀྱི་དཔེ་ཚད་ཚང་མ་ཉིན་གཅིག་ལ་བླངས་པ་རེད། དེ་ཟླ་ 12 ཚེས་ 21 རེད། སློབ་གྲྭ་ཆེན་མོས་ཀུ་ར་ཀ་བིའི་ཞིང་ཆུའི་ནང་ལ་མེང་གེ་ནི་ས་ (manganese) ཟེར་བའི་ལྕགས་རིགས་མང་དྲགས་པ་ཡང་རྙེད་འདུག དེ་ཚད་གཞི་ལས་ལྡབ་ 12 ལྷག་རེད། སློབ་གྲྭ་ཆེན་མོས་མི་ཚང་མས་གཟབ་གཟབ་བྱེད་དགོས་རེད་ཅེས་བཤད་འདུག སྦྲུམ་མ་དང་ལོ་ལྔ་མ་ལོན་པའི་ཕྲུ་གུ་དམིགས་བསལ་རེད། ཅི་ལིའི་སྨན་པའི་ཚོགས་པའི་བསླབ་བྱ་མཐའ་མ་ནི། ཉེན་ཁ་ཆེ་བའི་མི་ཚོས་འཁྱགས་སྔོ་ཚལ་བཟས་ན་ཡག་པ་རེད་ཅེས་བཤད་འདུག འཕྲོད་བསྟེན་ལྷན་ཁང་གིས་ཁྱིམ་ནང་གི་ཆུ་བཏུང་ན་འགྲིག་གི་རེད་ཅེས་བཤད་འདུག"
+      },
+      "do": {
+        "en": "You can drink tap water. Do not touch or use water from the Mapocho or San Francisco rivers. Do not buy lettuce if the label does not say where it was grown. Babies, small children, pregnant women, and older people with long-term illness: frozen vegetables are a better choice. Wash all vegetables with tap water. But Laura Börgel (poison expert, University of Chile) says washing does not take the metal out.",
+        "bo": "ཁྱིམ་གྱི་ཆབ་མཆོད་ན་འགྲིག་གི་རེད། མ་པོ་ཅོ་དང་སན་ཕ་རན་སིས་ཀོ་གཙང་པོའི་ཆུ་ལ་མ་རེག་རོགས་གནང་། བེད་སྤྱོད་ཀྱང་མ་གནང་རོགས། ཐུམ་སྒྲིལ་གྱི་ཁ་བྱང་ལ་ག་ནས་ཡོང་བ་མ་བྲིས་ན་ལེ་ཊུས་དེ་མ་གཟིགས་རོགས་གནང་། ཕྲུ་གུ་སྐྱེས་མ་ཐག་པ་དང་། ཕྲུ་གུ་ཆུང་ཆུང་། སྦྲུམ་མ། ནད་གཅོང་ཡོད་པའི་བགྲེས་སོང་བཅས་ཀྱིས་འཁྱགས་སྔོ་ཚལ་མཆོད་ན་ཡག་པ་རེད། སྔོ་ཚལ་ཚང་མ་ཁྱིམ་གྱི་ཆབ་ཀྱིས་བསིལ་རོགས་གནང་། འོན་ཀྱང་ལའུ་ར་བོར་ཇེལ་ (ཅི་ལིའི་སློབ་གྲྭ་ཆེན་མོའི་དུག་གི་མཁས་པ) ཡིས་ཆུས་བཀྲུས་ནས་ལྕགས་རིགས་དེ་འདོན་ཐུབ་ཀྱི་མ་རེད་ཅེས་བཤད་འདུག"
+      },
+      "date": "2026-12-31",
+      "ongoing": true,
+      "sources": [
+        {
+          "name": "T13",
+          "url": "https://www.t13.cl/noticia/nacional/minsal-revela-resultados-muestras-lechugas-regadas-aguas-del-mapocho-31-12-2026"
+        },
+        {
+          "name": "The Clinic",
+          "url": "https://www.theclinic.cl/2026/12/31/emergencia-por-contaminacion-del-mapocho-que-muestran-los-datos-preliminares-de-agua-suelo-y-lechugas-en-curacavi-y-maria-pinto"
+        },
+        {
+          "name": "El Mostrador",
+          "url": "https://www.elmostrador.cl/noticias/pais/2026/12/31/mapocho-inta-detecta-126-veces-el-limite-de-manganeso-en-agua-de-riego-y-pide-cautela-con-lechugas"
+        },
+        {
+          "name": "La Tercera",
+          "url": "https://www.latercera.com/nacional/noticia/colmed-mantiene-recomendacion-de-preferir-verduras-congeladas-en-la-poblacion-de-riesgo-hasta-conocer-nuevos-resultados-de-analisis/"
+        },
+        {
+          "name": "Cooperativa",
+          "url": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/aguas-andinas-mantendra-paralizadas-seis-plantas-pese-a-mejoria-en-la/2026-12-29/154615.html"
+        },
+        {
+          "name": "Meganoticias",
+          "url": "https://meganoticias.cl/nacional/539454-toxicologa-riesgos-consumir-lechuga-agua-contaminada-mapocho-24-12-2026.html"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Many people have the flu now",
+        "bo": "ད་ལྟ་མི་མང་པོར་ཆམ་རིམས་ཕོག་འདུག"
+      },
+      "text": {
+        "en": "There is much more flu (influenza A) in Chile than is normal in summer. Doctors found 913 cases in one week. In the same week last year there were 376. The flu can be serious for older people, small children and pregnant women. It can also be serious for people with a long-term illness.",
+        "bo": "ཅི་ལིར་དབྱར་ཁར་ཆམ་རིམས་ནམ་རྒྱུན་ལས་མང་བ་འདུག བདུན་ཕྲག་གཅིག་ནང་མི་ 913 ལ་ཕོག་འདུག ན་ནིང་གི་བདུན་ཕྲག་དེར་མི་ 376 ལ་ཕོག་པ་རེད། བགྲེས་སོང་དང་། ཕྲུ་གུ་ཆུང་ཆུང་། སྦྲུམ་མ། ནད་གཅོང་ཡོད་པའི་མི་བཅས་ལ་ཉེན་ཁ་ཆེ་བ་ཡོད་པ་རེད།"
+      },
+      "do": {
+        "en": "Wash your hands often and open the windows. Use a mask if you are sick. See a doctor quickly if it is hard to breathe or your chest hurts. Are you 60 or older, without a flu vaccine this year? The Ministry of Health asks you to get one.",
+        "bo": "ཕྱག་ཡང་ཡང་བསིལ་རོགས་གནང་། སྒེའུ་ཁུང་ཕྱེ་རོགས་གནང་། སྙུང་གཞི་ཡོད་ན་ཁ་རས་གྱོན་རོགས་གནང་། དབུགས་གཏོང་ཁག་པོ་བྱུང་ན། ཡང་ན་བྲང་ཁོག་སྙུང་ན་མགྱོགས་པོ་སྨན་པ་བསྟེན་རོགས་གནང་། འཕྲོད་བསྟེན་ལྷན་ཁང་གིས་ད་ལོ་ཆམ་རིམས་ཀྱི་སྔོན་འགོག་སྨན་ཁབ་མ་བརྒྱབ་པའི་ལོ་ 60 ཡན་གྱི་མི་ཚོས་སྨན་ཁབ་རྒྱག་དགོས་རེད་ཅེས་བཤད་འདུག"
+      },
+      "date": "2026-12-28",
+      "ongoing": true,
+      "sources": [
+        {
+          "name": "La Tercera",
+          "url": "https://www.latercera.com/tendencias/noticia/es-algo-totalmente-anormal-los-sintomas-de-la-influenza-a-la-enfermedad-que-aumenta-sus-casos-en-chile/"
+        },
+        {
+          "name": "Cooperativa",
+          "url": "https://www.cooperativa.cl/noticias/pais/salud/enfermedades-respiratorias/minsal-reporto-inusual-alza-de-circulacion-de-virus-respiratorios/2026-12-18/161654.html"
+        }
+      ]
+    }
+  ],
+  "chile": [
+    {
+      "title": {
+        "en": "The United States puts a 15% tax on copper, Chile's most important export",
+        "bo": "ཨ་མེ་རི་ཀས་ཟངས་ལ་ཁྲལ་བརྒྱ་ཆ་ 15 བཀལ་འདུག ཟངས་ནི་ཅི་ལིས་ཕྱི་རྒྱལ་ལ་འཚོང་བའི་དངོས་པོ་གལ་ཆེ་ཤོས་རེད།"
+      },
+      "text": {
+        "en": "The new tax starts today, 1 January. It is for refined (clean) copper from other countries. It can go up to 30% in January 2028. Donald Trump (President of the United States) says his country needs to make more of its own copper. Chile sells 46% of the refined copper that the United States buys from abroad. Copper also brings more than half of Chile's export money. Chile's government is worried, but says the tax is for all countries, not only Chile. Daniel Mas (Minister of Mining of Chile) asked people to stay calm.",
+        "bo": "ཁྲལ་གསར་པ་དེ་དེ་རིང་ཟླ་ 1 ཚེས་ 1 ནས་འགོ་ཚུགས་པ་རེད། དེ་རྒྱལ་ཁབ་གཞན་གྱི་ཟངས་གཙང་མ་ (refined copper) ལ་རྒྱག་གི་རེད། 2028 ཟླ་ 1 པར་བརྒྱ་ཆ་ 30 བར་འཕར་སྲིད། ཌོ་ནལ་ཊོམ་ཕི་ (ཨ་མེ་རི་ཀའི་སྲིད་འཛིན) ཡིས་ཨ་མེ་རི་ཀས་རང་གི་ཟངས་མང་བ་བཟོ་དགོས་རེད་ཅེས་བཤད་འདུག ཨ་མེ་རི་ཀས་ཕྱི་རྒྱལ་ནས་ཉོ་བའི་ཟངས་གཙང་མའི་བརྒྱ་ཆ་ 46 ཅི་ལི་ནས་ཡོང་གི་ཡོད་རེད། ཅི་ལིས་ཕྱི་རྒྱལ་ལ་དངོས་པོ་བཙོང་བའི་དངུལ་གྱི་ཕྱེད་ཀ་ལས་མང་བ་ཟངས་ནས་ཡོང་གི་ཡོད་རེད། ཅི་ལིའི་གཞུང་ལ་སེམས་ཁྲལ་ཡོད་རེད། འོན་ཀྱང་ཁྲལ་དེ་རྒྱལ་ཁབ་ཚང་མར་རེད། ཅི་ལི་གཅིག་པུར་མ་རེད་ཅེས་བཤད་འདུག ཌ་ནི་ཡེལ་མས་ (ཅི་ལིའི་གཏེར་ཁའི་བློན་ཆེན) ཀྱིས་མི་ཚོས་སེམས་ཁྲལ་བྱེད་མི་དགོས་ཞེས་བཤད་འདུག"
+      },
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "name": "T13",
+          "url": "https://www.t13.cl/noticia/politica/gobierno-manifiesta-preocupacion-por-nuevo-alza-aranceles-al-cobre-eeuu-31-12-2026"
+        },
+        {
+          "name": "CNN Chile",
+          "url": "https://www.cnnchile.com/negocios/trump-arancel-15-por-ciento-cobre-refinado-chile-estados-unidos-2027/"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The lowest legal salary goes up a little from today",
+        "bo": "ཁྲིམས་ཀྱིས་གཏན་འཁེལ་བའི་ཕོགས་ཉུང་ཤོས་དེ་རིང་ནས་ཏོག་ཙམ་འཕར་གྱི་རེད།"
+      },
+      "text": {
+        "en": "By law, Chile's lowest monthly salary must rise when prices rise. It was 553,553 pesos for workers aged 18 to 65. News reports say it will be about 566,000 pesos. This number is not official yet. The government must publish the final number by 15 January. Workers should see the increase in their January pay.",
+        "bo": "ཁྲིམས་ལྟར་གོང་འཕར་ན་ཅི་ལིའི་ཟླ་རེའི་ཕོགས་ཉུང་ཤོས་ཀྱང་འཕར་དགོས་རེད། ལོ་ 18 ནས་ 65 བར་གྱི་ལས་མི་ལ་ཕོགས་དེ་པེ་སོ་ (pesos) 553,553 ཡོད་པ་རེད། གསར་འགྱུར་གྱིས་པེ་སོ་ 566,000 ཙམ་ཡོང་གི་རེད་ཅེས་བཤད་འདུག གྲངས་ཀ་འདི་ད་དུང་གཏན་འཁེལ་མ་རེད། གཞུང་གིས་གྲངས་ཀ་མཐའ་མ་ཟླ་ 1 ཚེས་ 15 གོང་ལ་བསྒྲགས་དགོས་རེད། ལས་མི་ཚོར་ཟླ་ 1 པའི་ཕོགས་ནང་འཕར་བ་དེ་ཐོབ་དགོས་རེད།"
+      },
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "name": "BioBioChile",
+          "url": "https://www.biobiochile.cl/noticias/servicios/explicado/2026/12/30/los-reajustes-que-tendrian-el-sueldo-minimo-y-la-gratificacion-legal-en-2027-por-variacion-del-ipc.shtml"
+        },
+        {
+          "name": "Nuevo Poder",
+          "url": "https://www.nuevopoder.cl/sueldo-minimo-sube-a-cerca-de-566-mil-desde-el-1-enero-y-reajusta-pensiones-alimenticias/"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "title": {
+        "en": "Oil price jumps because the US may attack Iran again",
+        "bo": "ཨ་མེ་རི་ཀས་ཨི་རན་ལ་ཡང་བསྐྱར་དམག་རྒོལ་བྱེད་སྲིད། དེར་བརྟེན་རྡོ་སྣུམ་གྱི་གོང་འཕར་འདུག"
+      },
+      "text": {
+        "en": "Donald Trump (President of the United States) met his security team on Wednesday in Florida. They talked about new attacks on Iran, two people told the news agency Reuters. Their names are not public, and no decision was announced. Iran says it is ready for full war. On Thursday oil rose more than 6%, to about 90 dollars a barrel (159 litres). This matters because expensive oil can raise the price of petrol and food in many countries.",
+        "bo": "ཌོ་ནལ་ཊོམ་ཕི་ (ཨ་མེ་རི་ཀའི་སྲིད་འཛིན) དང་ཁོང་གི་བདེ་འཇགས་ལས་བྱེད་པ་ཚོ་གཟའ་ལྷག་པར་ཕི་ལོ་རི་ཌ་ (Florida) ལ་ཐུག་པ་རེད། ཁོང་ཚོས་ཨི་རན་ལ་དམག་རྒོལ་གསར་པ་བྱེད་རྒྱུའི་སྐོར་བཤད་པ་རེད་ཅེས་མི་གཉིས་ཀྱིས་རོ་ཡི་ཊར་ (Reuters) གསར་འགྱུར་ཁང་ལ་བཤད་འདུག མི་དེ་གཉིས་ཀྱི་མིང་བསྒྲགས་མི་འདུག ཐག་བཅད་པའི་གསར་འགྱུར་ཡང་མི་འདུག ཨི་རན་གྱིས་དམག་ཆེན་པོ་རྒྱག་རྒྱུར་གྲ་སྒྲིག་ཡོད་རེད་ཅེས་བཤད་འདུག གཟའ་ཕུར་བུར་རྡོ་སྣུམ་གྱི་གོང་བརྒྱ་ཆ་ 6 ལས་མང་བ་འཕར་འདུག ད་ལྟ་ཟོམ་གཅིག་ལ་ (ལི་ཊར་ 159) ཨ་མེ་རི་ཀའི་སྒོར་ 90 ཙམ་རེད། རྡོ་སྣུམ་གོང་ཆེན་པོ་བྱུང་ན་རྒྱལ་ཁབ་མང་པོར་རླངས་འཁོར་གྱི་རྡོ་སྣུམ་དང་ཁ་ལག་གི་གོང་འཕར་སྲིད།"
+      },
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "name": "Business Recorder / Reuters",
+          "url": "https://www.brecorder.com/news/40456135/oil-surges-7-as-trump-weighs-resuming-iran-strikes"
+        },
+        {
+          "name": "WHAV / AP",
+          "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Congo and rebels agree to stop fighting for one month",
+        "bo": "ཀོང་གོའི་གཞུང་དང་གྱེན་ལངས་པ་ཚོས་ཟླ་བ་གཅིག་རིང་དམག་མཚམས་འཇོག་རྒྱུར་མོས་མཐུན་བྱས་འདུག"
+      },
+      "text": {
+        "en": "The Democratic Republic of the Congo, in Africa, made this agreement with rebels. Rebels are armed people who fight the government. The pause began on Thursday night. It covers parts of North Kivu and South Kivu, in the east. Help can now reach sick and hungry people more easily. Ebola, a very serious illness, has killed more than 7,000 people there since May. But the pause does not cover Ituri, the area with the most Ebola deaths. More than seven million people have left their homes because of the war. Earlier agreements did not bring lasting peace.",
+        "bo": "ཨ་ཕི་རི་ཀའི་ཀོང་གོ་དམངས་གཙོ་རྒྱལ་ཁབ་ (Democratic Republic of the Congo) ཀྱིས་གྱེན་ལངས་པ་ (rebels) ཚོ་དང་གྲོས་མཐུན་འདི་བཟོས་པ་རེད། གྱེན་ལངས་པ་ནི་གཞུང་ལ་ངོ་རྒོལ་བྱེད་པའི་གོ་མཚོན་ཡོད་པའི་མི་རེད། དམག་མཚམས་གཟའ་ཕུར་བུའི་མཚན་མོ་ནས་འགོ་ཚུགས་པ་རེད། དེ་ཤར་ཕྱོགས་ཀྱི་ཀི་བུ་བྱང་མ་ (North Kivu) དང་ཀི་བུ་ལྷོ་མའི་ (South Kivu) ས་ཆ་ཁ་ཤས་ལ་རེད། ད་ནད་པ་དང་ལྟོགས་པའི་མི་ཚོར་རོགས་རམ་ལས་སླ་པོ་སླེབས་སྲིད། ཟླ་ 5 པ་ནས་བཟུང་ཨི་བོ་ལ་ (Ebola) ཟེར་བའི་ནད་ཚབས་ཆེན་གྱིས་མི་ 7,000 ལས་མང་བ་འདས་འདུག འོན་ཀྱང་ཨི་ཊུ་རི་ (Ituri) ལ་དམག་མཚམས་འདི་ཡོད་མ་རེད། ཨི་བོ་ལས་འདས་པའི་མི་མང་ཤོས་ས་ཆ་དེར་ཡོད་རེད། དམག་གི་རྐྱེན་གྱིས་མི་ས་ཡ་བདུན་ལས་མང་བས་རང་ཁྱིམ་བཞག་ནས་ཕྱིན་པ་རེད། སྔོན་གྱི་གྲོས་མཐུན་གྱིས་ཡུན་རིང་གི་ཞི་བདེ་བཟོ་ཐུབ་མི་འདུག"
+      },
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "name": "CP24 / AP",
+          "url": "https://www.cp24.com/news/world/2026/12/31/congo-and-rebel-groups-agree-to-one-month-ceasefire-for-delivery-of-humanitarian-aid/"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Snow buried a village in Kashmir, and many people are dead",
+        "bo": "ཁ་ཆེའི་ཡུལ་ལ་གངས་རུད་ཀྱིས་གྲོང་གསེབ་ཅིག་མནན་འདུག མི་མང་པོ་འདས་འདུག"
+      },
+      "text": {
+        "en": "A very large amount of snow fell from a mountain onto GG Sheikh, a village in Gurez Valley. This is in the part of Kashmir that India governs. The news came out only on Thursday, some days later. The number of dead is not clear. Jitendra Singh (a minister in India's national government) said at least 65 people may be dead. Omar Abdullah (Chief Minister of Jammu and Kashmir) said about 30 bodies were found. He said 25 to 28 people are missing. It is the heaviest snow there in at least ten years, and rescue work is difficult.",
+        "bo": "གུ་རེཛ་ (Gurez) ལུང་པའི་གྲོང་གསེབ་ GG Sheikh ལ་རི་ནས་གངས་རུད་ཆེན་པོ་ཞིག་བརྒྱབ་འདུག ས་ཆ་འདི་རྒྱ་གར་གྱིས་དབང་བའི་ཁ་ཆེའི་ཡུལ་ (Kashmir) ནང་ལ་རེད། ཉིན་ཁ་ཤས་རྗེས་གཟའ་ཕུར་བུར་གཞི་ནས་གསར་འགྱུར་འདི་ཐོན་པ་རེད། མི་ག་ཚོད་འདས་པ་ད་དུང་གསལ་པོ་མི་འདུག ཇི་ཊེན་ཌ་ར་སིང་ (རྒྱ་གར་གཞུང་གི་བློན་ཆེན) གིས་མི་ཉུང་མཐར་ 65 འདས་སྲིད་ཅེས་བཤད་འདུག ཨོ་མར་ཨབ་དུལ་ལ་ (ཇམ་མུ་དང་ཁ་ཆེའི་ས་ཁུལ་གྱི་བློན་ཆེན་གཙོ་བོ) ཡིས་ཕུང་པོ་ 30 ཙམ་རྙེད་པ་རེད་ཅེས་བཤད་འདུག ཁོང་གིས་མི་ 25 ནས་ 28 བར་རྙེད་མི་འདུག་ཅེས་བཤད་འདུག ཉུང་མཐར་ལོ་བཅུའི་ནང་གངས་འདི་ཆེ་ཤོས་རེད། མི་སྐྱོབ་པའི་ལས་ཀ་ཁག་པོ་འདུག"
+      },
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "name": "Euronews / AP",
+          "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor"
+        },
+        {
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254"
+        }
+      ]
+    }
+  ]
+}
